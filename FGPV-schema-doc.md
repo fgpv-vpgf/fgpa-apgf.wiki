@@ -1,4 +1,6 @@
-# FGPV Config Schema definition
+# FGPV V 2.0 Config Schema definition
+
+The schema.json file can be found [here](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/src/content/samples/schema.json)
 
 | Name    | Type    | Description | Example |
 | ------- | ------- | ----------- | ------- |
