@@ -693,6 +693,6 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/tree/8-schemaDoc/src/locales/help/images/services-export-timestamp.PNG)
+![timestamp](fgpa-apgf/src/locales/help/images/services-export-timestamp.PNG)
 
 [back to timestamp](#export--timestamp)
