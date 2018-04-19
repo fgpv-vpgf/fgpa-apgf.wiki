@@ -19,6 +19,7 @@ User Interface configuration
     "fullscreen": ...,
     "logoUrl": ...,
     "title": ...,
+    "restrictNavigation": ...,
     "failureFeedback": {
         "failureMessage": ...,
         "failureImageUrl": ...
@@ -32,7 +33,6 @@ User Interface configuration
     "navBar": {
         "extra": ...
     },
-    "restrictNavigation": ...,
     "sideMenu": {
         "logo": ...,
         "items": [   ]
