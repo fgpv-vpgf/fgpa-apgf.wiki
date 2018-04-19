@@ -223,13 +223,13 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : proxyUrl**_](#services--proxyurl) | *string* | An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers. | `""` | `"http://.../ProxyEndPoint"` | Services/Service End Points | Yes | - |
+| [_**services : proxyUrl**_](#services--proxyurl) | *string* | An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers. | `""` | `"http://.../EndPoint"` | Services/Service End Points | Yes | - |
 
 >### exportMapUrl
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : exportMapUrl**_](#services--exportmapurl) | *string* | An ESRI service endpoint for generating map images.  Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous. | `""` | `"http://.../ExportMapEndPoint"` | Services/Service End Points | Yes | - |
+| [_**services : exportMapUrl**_](#services--exportmapurl) | *string* | An ESRI service endpoint for generating map images. Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous. | `""` | `"http://.../EndPoint"` | Services/Service End Points | Yes | - |
 
 >### geometryUrl
 
