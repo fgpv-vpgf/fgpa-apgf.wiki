@@ -2,6 +2,167 @@
 
 The schema.json file can be found [here](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/schema.json)
 
+1. `[Map](#map)`
+2. [UI](#ui)
+3. [Services](#services)
+4. [Version](#version)
+5. [Language](#language)
+
+- [Appendix](#appendix)
+
+# **UI**
+
+User Interface configuration
+
+```js
+"ui": {
+    "fullscreen": ...,
+    "logoUrl": ...,
+    "title": ...,
+    "failureFeedback": {
+        "failureMessage": ...,
+        "failureImageUrl": ...
+    },
+    "appBar": {
+        "sideMenu": ...,
+        "geoSearch": ...,
+        "basemap": ...,
+        "layers": ...
+    },
+    "navBar": {
+        "extra": ...
+    },
+    "restrictNavigation": ...,
+    "sideMenu": {
+        "logo": ...,
+        "items": [   ]
+    },
+    "about": {
+            "content": ...,
+        OR
+            "folderName": ...
+    },
+    "help": {
+        "folderName": ...,
+    },
+    "legend": {
+        "reorderable": ...,
+        "allowImport": ...,
+        "isOpen": {
+                "large": ...,
+                "medium": ...,
+                "small": ...
+        }
+    },
+    "tableIsOpen": {
+        "id": ...,
+        "large": ...,
+        "medium": ...,
+        "small": ...
+    }
+}
+```
+
+>## **ui**
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| **ui** | *object* | User Interface configuration. ||| UI | - | - |
+
+>### fullscreen
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : fullscreen**_](#ui--fullscreen) | *boolean* | Indicates viewer takes up entire viewport. | `false` | `false` | UI/General | - | - |
+
+>### logoUrl
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : logoUrl**_](#ui--logourl) | *string* | An optional image to be used in the place of the default viewer logo. | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | Yes | - |
+
+>### title
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : title**_](#ui--title) | *string* | An optional title to be used in the place of the default viewer title. | - | `My custom title` | UI/Side Menu | - | - |
+
+>### restrictNavigation
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : restrictNavigation**_](#ui--restrictnavigation) | *boolean* | Will restrict the user from panning beyond the maximum extent. | `false` | `false` | UI/Navigation | - | - |
+
+>### failureFeedback
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : failureFeedback**_](#ui--failurefeedback) | *object* | Failure information. ||| UI/General | Yes | - |
+| **failureFeedback : failureMessage** | *string* | An optional message to be used in place of the failure message | - |`"That's a fail :-("`| UI/General | Yes | - |
+| **failureFeedback : failureImageUrl** | *string* | An optional image to be used in place of the failure Image. | - | `"https://path2Image/MyFailureImage.gif"` | UI/General | Yes | - |
+
+>### appBar
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : appBar**_](#ui--appbar) | *object* | Provides configuration to the main app toolbar. If not supplied, the default appbar controls are displayed. To completely hide the toolbar, provide the following: { sideMenu: false, geoSearch: false, layers: false }. ||| UI/Application Bar | - | - |
+| **appBar : sideMenu** | *boolean* | Shows the side menu button in the main app toolbar. | `true` | `true` | UI/Application Bar | - | - |
+| **appBar : geoSearch** | *boolean* | Shows the geosearch button in the main app toolbar. The button will be hidden if geosearch component is disabled or no search service URLs are provided. | `true` | `true` | UI/Application Bar | - | - |
+| **appBar : basemap** | *boolean* | Shows the basemap selector button in the main app toolbar. | `true` | `true` | UI/Application Bar | - | - |
+| **appBar : layers** | *boolean* | Shows the layers button in the main app toolbar. | `true` | `true` | UI/Application Bar | - | - |
+
+>### navBar
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : navBar**_](#ui--navbar) | *object* | Provides configuration to the nav bar. If not supplied the default nav bar buttons are shown. ||| UI/Navigation | - | - |
+| **navBar : extra** | *array* | Set visible navigation bar buttons. Possible values: _**"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"**_ | `["fullscreen", "geoLocator", "home", "help"]` | `["home", "help", "fullscreen", "geoSearch", "sideMenu", "layers"]` | UI/Navigation | - | - |
+
+>### sideMenu
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**ui : sideMenu**_](#ui--sidemenu) | *object* | Specifies which options are available in the left side menu. ||| UI/Side Menu | - | - |
+| **sideMenu : logo** | *boolean* | Indicates if the logo should be shown in the left side menu. | `true` | `true` | UI/Side Menu | Yes | - |
+| **sideMenu : items** | *array* | Side Menu set of buttons. Divide the menu using array symbols _**[]**_.  Possible values are _**"layers", "basemap", "geoSearch", "about", "fullscreen", "export", "share", "touch", "help", "language", "plugins"**_| `[["layers", "basemap"], ["fullscreen", "export", "share", "touch", "help", "about"], ["language"], ["plugins"]]` |`[["layers", "basemap"], ["fullscreen", "export", "about"], ["language"]]`| UI/Side Menu | - | - |
+
+>### about
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| _**about**_ | *object* | Specifies the location/content of the about section. ||| UI/Side Menu | - | - |
+| **about : content** | *string* | The content of the about section. | - | `"This is about about"` | UI/Side Menu | - | - |
+| **about : folderName** | *string* | The folder which contains the content for the about section. | - | `\aboutIsHere\` | UI/Side Menu | - | - |
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| _**help**_ | *object* | Specifies details for the Help section. ||| UI/Side Menu | Yes | - |
+| **help : folderName** | *string* | Help folder name which contains the help description and images. || `\HelpIsHere\` | UI/Side Menu | Yes | Yes |
+
+>### legend
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| _**legend**_ | *object* | Specifies options for the legend like reordering, importing, etc. ||| UI/General | - | - |
+| **legend : reorderable** | *boolean* | Specifies if the items in the legend can be reordered; structured legend ignores this property. | `true` | `true` | UI/General | - | - |
+| **legend : allowImport** | *boolean* | Specifies if the user-added layers are allowed. | `true` | `true` | UI/General | - | - |
+| _**legend : isOpen**_ | *object* | Specifies whether the legend is opened by default on initial loading of the map for small, medium, and large viewports. ||| UI/General | - | - |
+| **isOpen : large** | *boolean* | Whether the legend is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | - | - |
+| **isOpen : medium** | *boolean* | Whether the legend is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | - | - |
+| **isOpen : small** | *boolean* | Whether the legend is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | - | - |
+
+>### tableIsOpen
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| _**tableIsOpen**_ | *object* | A set of service endpoints used by the viewer. ||| UI/General | Yes | - |
+| **id** | *string* | The id of the layer for referencing within the viewer. | - | `"mylayerID"` | UI/General | Yes | Yes |
+| **large** | *boolean* | Whether the table panel is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | Yes | - |
+| **medium** | *boolean* | Whether the table panel is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | Yes | - |
+| **small** | *boolean* | Whether the table panel is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | Yes | - |
+
+[back to UI top](#UI)
+
 # **Services**
 
 A set of service endpoints used by the viewer.
@@ -163,7 +324,7 @@ A set of service endpoints used by the viewer.
 
 The schema version used to validate the configuration file.  The schema should enumerate the list of versions accepted by this version of the viewer.
 
-```JSON
+```js
 "version": "2.2"
 ```
 
@@ -176,13 +337,125 @@ ISO 639-1 code | Language | Default
 "en"| English | Yes
 "fr"| French |
 
-```JSON
+```js
 "language": "en"
 ```
 
 ## **Appendix**
 
->## **Services : proxyUrl**
+>## **ui : fullscreen**
+
+```js
+    "ui"{
+        ...,
+        "fullscreen": true,
+        ...
+    }
+```
+
+[back to fullscreen](#fullscreen)
+
+>## **ui : logoUrl**
+
+**Note:** if you want your custom logo to be shown, you have to set **"sideMenu" {"logo": true}** (see [sideMenu](#sidemenu))
+
+```js
+    "ui"{
+        ...,
+        "logoUrl": "data:image/png;base64,image encoded",
+        ...
+    }
+```
+
+![logoUrl](./images/ui-logo.PNG)
+
+[back to logoUrl](#logourl)
+
+>## **ui : title**
+
+```js
+    "ui"{
+        ...,
+        "title": "Custom title",
+        ...
+    }
+```
+
+![title](./images/ui-title.PNG)
+
+[back to title](#title)
+
+>## **ui : restrictNavigation**
+
+```js
+    "ui"{
+        ...,
+        "restrictNavigation": true,
+        ...
+    }
+```
+
+[back to restrictNavigation](#restrictnavigation)
+
+>## **ui : failureFeedback**
+
+```js
+    "ui"{
+        ...,
+        "failureFeedback": {
+            "failureMessage": "That's a fail :-(",
+            "failureImageUrl":"https://files.gitter.im/AleksueiR/eR5s/dinoscream.gif"
+        },
+        ...
+    }
+```
+
+![failureFeedback](./images/ui-failurefeedback.gif)
+
+[back to failureFeedback](#failurefeedback)
+
+>## **ui : appBar**
+
+The application bar could be found at the top left corner of the viewer.
+
+```js
+    "ui"{
+        ...,
+        "appBar": {
+            "sideMenu": true,
+            "geoSearch": true,
+            "basemap": true,
+            "layers": true
+        },
+        ...
+    }
+```
+
+Putting false to an element will hide it.
+
+![appBar](./images/ui-appBar.PNG)
+
+[back to appBar](#appbar)
+
+>## **ui : navBar**
+
+The application bar could be found at the bottom right corner of the viewer.
+
+```js
+    "ui"{
+        ...,
+        "navBar": {
+            "extra": ["fullscreen", "geoLocator", "home", "help", "basemap", "geoSearch", "sideMenu", "layers"]
+        },
+        ...
+    }
+```
+
+![navBar](./images/ui-navBar.PNG)
+
+[back to navBar](#navbar)
+
+>## **services : proxyUrl**
 
 You can find more information about **proxy services** [here](https://developers.arcgis.com/documentation/core-concepts/security-and-authentication/working-with-proxies/).
 
@@ -194,10 +467,9 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-
 [back to proxyUrl](#proxyurl)
 
->## **Services : exportMapUrl**
+>## **services : exportMapUrl**
 
 You can find more information about **exporting map to image services** [here](https://developers.arcgis.com/rest/services-reference/export-web-map-task.htm).
 
@@ -216,7 +488,7 @@ This service is used when you push the **DOWNLOAD** button of the [export](#serv
 
 [back to exportMapUrl](#exportmapurl)
 
->## **Services : geometryUrl**
+>## **services : geometryUrl**
 
 You can find more information about the **geometry services** [here](https://developers.arcgis.com/rest/services-reference/geometry-service.htm).
 
@@ -231,7 +503,7 @@ You can find more information about the **geometry services** [here](https://dev
 [back to geometryUrl](#geometryurl)
 
 
->## **Services : googleAPIKey**
+>## **services : googleAPIKey**
 
 You can find more information about the **google API Key service** [here](https://developers.google.com/maps/documentation/embed/get-api-key).
 
@@ -246,7 +518,7 @@ You can find more information about the **google API Key service** [here](https:
 [back to googleAPIKey](#googleapikey)
 
 
->## **Services : search**
+>## **services : search**
 
 ```js
     "services"{
@@ -264,7 +536,7 @@ Searches can be done through the search bar.
 
 [back to search](#search)
 
->## Services : search : disabledSearches
+>## services : search : disabledSearches
 
 **Be cautious, the types of search identified in the array will be enabled in the viewer.**
 
@@ -277,7 +549,7 @@ Searches can be done through the search bar.
 
 [back to search](#search)
 
->## Services : search : serviceUrls
+>## services : search : serviceUrls
 
 Default search services are provided by Natural Resources Canada and cover Canadian territories. You can find more information about thoses services here:
 
@@ -301,7 +573,7 @@ Default search services are provided by Natural Resources Canada and cover Canad
 [back to serviceUrls](#search--serviceurls)
 
 
->## **Services : export**
+>## **services : export**
 
 ```js
     "services"{
@@ -328,7 +600,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 [back to export](#export)
 
->## Services : export : title
+>## services : export : title
 
 ```js
     "export": {
@@ -345,7 +617,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 [back to title](#export--title)
 
->## Services : export : map
+>## services : export : map
 
 ```js
     "export": {
@@ -361,7 +633,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 [back to map](#export--map)
 
->## Services : export : mapElements
+>## services : export : mapElements
 
 ```js
     "export": {
@@ -377,7 +649,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 [back to mapElements](#export--mapelements)
 
->## Services : export : legend
+>## services : export : legend
 
 ```js
     "export": {
@@ -393,7 +665,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 [back to legend](#export--legend)
 
->## Services : export : footnote
+>## services : export : footnote
 
 ```js
     "export": {
@@ -409,7 +681,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 [back to footnote](#export--footnote)
 
->## Services : export : timestamp
+>## services : export : timestamp
 
 ```js
     "export": {
