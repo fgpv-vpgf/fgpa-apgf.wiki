@@ -367,7 +367,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![logoUrl](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-logo.PNG)
+![logoUrl](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-logo.png)
 
 [back to logoUrl](#logourl)
 
@@ -381,7 +381,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-title.PNG)
+![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-title.png)
 
 [back to title](#title)
 
