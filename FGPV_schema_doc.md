@@ -1,653 +1,426 @@
-# FGPV V 2.0 Config Schema definition
+# **The Federal Geospatial Platform Viewer (FGPV) schema V. 2.3**
+
+The schema.json file can be found [here](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/schema.json)
+
+# **Services**
+
+A set of service endpoints used by the viewer.
+```js
+"services": {
+    "proxyUrl": ...,
+    "exportMapUrl": ...,
+    "geometryUrl": ...,
+    "googleAPIKey": ...,
+    "search": {
+        "disabledSearches": [...],
+        "serviceUrls": {
+            "geoNames": ...,
+            "geoLocation": ...,
+            "geoSuggest": ...,
+            "provinces": ...,
+            "types": ...,
+        }
+    },
+    "export": {
+        "title": {
+            "isSelected": ...,
+            "isSelectable": ...,
+            "value": ...
+        },
+        "map": {
+            "isSelected": ...,
+            "isSelectable": ...
+        },
+        "mapElements": {
+            "isSelected": ...,
+            "isSelectable": ...
+        },
+        "legend": {
+            "isSelected": ...,
+            "isSelectable": ...
+        },
+        "footnote": {
+            "isSelected": ...,
+            "isSelectable": ...,
+            "value": ...
+        },
+        "timestamp": {
+            "isSelected": ...,
+            "isSelectable": ...
+        }
+    }
+}
+```
+
+>## **services**
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| **services** | *object* | A set of service endpoints used by the viewer. ||| Services | - | - |
+
+>### proxyUrl
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**services : proxyUrl**_](#services--proxyurl) | *string* | An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers. | `""` | `"http://.../ProxyEndPoint"` | Services/Service End Points | Yes | - |
+
+>### exportMapUrl
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**services : exportMapUrl**_](#services--exportmapurl) | *string* | An ESRI service endpoint for generating map images.  Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous. | `""` | `"http://.../ExportMapEndPoint"` | Services/Service End Points | Yes | - |
+
+>### geometryUrl
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**services : geometryUrl**_](#services--geometryurl) | *string* | A URL to an ESRI ArcGIS geometry service REST endpoint. | `""` | `"http://.../GeometryEndPoint"` | Services/Service End Points | Yes | - |
+
+>### googleAPIKey
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**services : googleAPIKey**_](#services--googleapikey) | *string* | Google API key to enable geo location. | `""` | `"AIzaSyBT6w4TvRdWFhFk35tc"` | Services/Service End Points | Yes | - |
+
+>### search
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**services : search**_](#services--search) | *object* | Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls ||| Services/Geo Search | - | - |
+| **search : disabledSearches** | *array* | Enable specific types of searches including: National Topographic System, Postal Code/Foward Sorting Area or Latitude/Longitude (e.g. 58.12;-100.67) | `[]` | `["NTS","LAT/LNG"]` | Services/Geo Search | - | - |
+
+>### search : serviceUrls
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [**search : serviceUrls**](#services--search--serviceurls) | *object* | Service endpoint urls ||| Services/Geo Search | Yes | - |
+| **serviceUrls : geoLocation** | *string* | Endpoint url for geoLocation service | `""` | `"https://.../en/locate?q="` | Services/Geo Search | Yes | - |
+| **serviceUrls : geoNames** | *string* | Endpoint url for geoNames service | `""` | `"https://.../en/geonames.json"` | Services/Geo Search | Yes | - |
+| **serviceUrls : geoSuggest** | *string* | Endpoint url for geoSuggest service | `""` | `"https://.../en/suggest?q="` | Services/Geo Search | Yes | - |
+| **serviceUrls : provinces** | *string* | Endpoint url for provinces service | `""` | `"https://.../en/codes/province.json"` | Services/Geo Search | Yes | - |
+| **serviceUrls : types** | *string* | Endpoint url for types service | `""` | `"https://.../en/codes/concise.json"` | Services/Geo Search | Yes | - |
 
-The schema.json file can be found [here](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/src/content/samples/schema.json)
+>### export
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| version | string | The schema version used to validate the configuration file.  The schema should enumerate the list of versions accepted by this version of the viewer. |  |
-| language | string | ISO 639-1 code indicating the language of strings in the schema file |  |
-| [ui](#ui) | object | A set of service endpoints used by the viewer |  |
-| [services](#services) | object | A set of service endpoints used by the viewer |  |
-| [map](#map) | object | Core map properties (extent sets, levels of detail) |  |
-| xmin | number |  |  |
-| ymin | number |  |  |
-| xmax | number |  |  |
-| ymax | number |  |  |
-Allowed version: ENUM(2.0)
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**services : export**_](#services--export) | *object* | Export properties. ||| Services/Export Map | - | - |
 
-Allowed language: ENUM(en, fr, es)
+>### export : title
 
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**export : title**_](#services--export--title) | *object* | Export title's properties. ||| Services/Export Map | - | - |
+| **title : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **title : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **title : value** | *string* | Value to appear by default | `""` | `"My map title"` | Services/Export Map | - | - |
 
-*****
+>### export : map
 
-## ui
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**export : map**_](#services--export--map) | *object* | Map component. ||| Services/Export Map | Yes | - |
+| **map : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
+| **map : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
 
-#### Type: object
+>### export : mapElements
 
-__A set of service endpoints used by the viewer__
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**export : mapElements**_](#services--export--mapelements) | *object* | North arrow and scalebar component. ||| Services/Export Map | - | - |
+| **mapElements : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **mapElements : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| theme | string | UI theme of the viewer |  |
-| logoUrl | string | An optional image to be used in the place of the default viewer logo |  |
-| [navBar](#navbar) | object |  |  |
-| [sideMenu](#sidemenu) | object | Specifies which options are available in the left side menu. |  |
-| restrictNavigation | boolean | Will restrict the user from panning beyond the maximum extent. |  |
-| about | undefined | About properties from configuration file or Markdown folder |  |
-| [help](#help) | object | Help properties |  |
-| [legend](#legend) | object |  |  |
-| [filterIsOpen](#filterisopen) | object | Specifies whether the filter panel is opened by default on initial loading of the map for small, medium, and large viewports |  |
-| [widgetsWidget](#widgetswidget) | object | FIXME |  |
-Allowed theme: ENUM(default)
+>### export : legend
 
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**export : legend**_](#services--export--legend) | *object* | Legend component. ||| Services/Export Map | Yes | - |
+| **legend : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **legend : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 
-*****
+>### export : footnote
 
-## navBar
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**export : footnote**_](#services--export--footnote) | *object* | Foot notice to add to exported map. ||| Services/Export Map | Yes | - |
+| **footnote : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **footnote : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **footnote : value** | *string* | Footnote value to appear by default | `""` | `"This is a foot notice"` | Services/Export Map | - | - |
 
-#### Type: object
+>### export : timestamp
 
-__add description to json file__
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [_**export : timestamp**_](#services--export--timestamp) | *object* | Timestamp component. ||| Services/Export Map | - | - |
+| **timestamp : isSelectable**| *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| **timestamp : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 
-Required: zoom
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| zoom | string |  |  |
-| extra | array |  |  |
-Allowed zoom: ENUM(all, buttons, slider)
+[back to Services top](#services)
 
-Allowed extra: ENUM(geoLocator, marquee, home, history, basemap, help, fullscreen)
+## **Version**
 
+The schema version used to validate the configuration file.  The schema should enumerate the list of versions accepted by this version of the viewer.
 
-*****
+```JSON
+"version": "2.2"
+```
 
-## extra:undefined
+## **Language**
 
-#### Type: string
+ISO 639-1 code indicating the language of strings in the schema file.
 
-__add description to json file__
+ISO 639-1 code | Language | Default
+----|----|----
+"en"| English | Yes
+"fr"| French |
 
-Allowed: ENUM(geoLocator, marquee, home, history, basemap, help, fullscreen)
+```JSON
+"language": "en"
+```
 
+## **Appendix**
 
-*****
+>## **Services : proxyUrl**
 
-## sideMenu
+You can find more information about **proxy services** [here](https://developers.arcgis.com/documentation/core-concepts/security-and-authentication/working-with-proxies/).
 
-#### Type: object
+```js
+    "services"{
+        ...,
+        "proxyUrl": "http://.../ProxyEndPoint",
+        ...
+    }
+```
 
-__Specifies which options are available in the left side menu.__
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| [logo](#logo) | boolean | Indicates if the logo should be shown in the left side menu. |  |
-| items | array |  |  |
+[back to proxyUrl](#proxyurl)
 
-*****
+>## **Services : exportMapUrl**
 
-## items:undefined
+You can find more information about **exporting map to image services** [here](https://developers.arcgis.com/rest/services-reference/export-web-map-task.htm).
 
-#### Type: array
 
-__add description to json file__
+```js
+    "services"{
+        ...,
+        "exportMapUrl": "http://.../ExportMapEndPoint",
+        ...
+    }
+```
 
-Allowed: ENUM(layers, basemap, about, fullscreen, export, share, touch, help, language)
+This service is used when you push the **DOWNLOAD** button of the [export](#services--export) dialog window.
 
+![download](./images/services-export-download.PNG)
 
-*****
+[back to exportMapUrl](#exportmapurl)
 
-## help
+>## **Services : geometryUrl**
 
-#### Type: object
+You can find more information about the **geometry services** [here](https://developers.arcgis.com/rest/services-reference/geometry-service.htm).
 
-__Help properties__
+```js
+    "services"{
+        ...,
+        "geometryUrl": "http://.../GeometryEndPoint",
+        ...
+    }
+```
 
-Required: folderName
+[back to geometryUrl](#geometryurl)
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| folderName | string | Help folder name who contain the help description and images |  |
 
-*****
+>## **Services : googleAPIKey**
 
-## legend
+You can find more information about the **google API Key service** [here](https://developers.google.com/maps/documentation/embed/get-api-key).
 
-#### Type: object
+```js
+    "services"{
+        ...,
+        "googleAPIKey": "AIzaSyBT6w4TvRdWFhFk35tc",
+        ...
+    }
+```
 
-__This is the initial configuration for an export component.__
+[back to googleAPIKey](#googleapikey)
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| reorderable | boolean | Specifies if the items in the legend can be reordered; structured legend ignores this property. |  |
-| allowImport | boolean | Specifies if the user-added layers are allowed. |  |
-| [isOpen](#isopen) | object | Specifies whether the legend is opened by default on initial loading of the map for small, medium, and large viewports |  |
-| isSelected | boolean | Indicates if the component is selected and included in the export graphic. |  |
-| isSelectable | boolean | Indicates if the component can be included or excluded from the export graphic by the user. |  |
-| value | string | Value to be passed to the generation function of this export component. |  |
 
-*****
+>## **Services : search**
 
-## isOpen
+```js
+    "services"{
+        ...,
+        "search": {
+            "disabledSearches": [...],
+            "serviceUrls": {...}
+        }
+        ...
+    }
+```
+Searches can be done through the search bar.
 
-#### Type: object
+![search](./images/services-search.PNG)
 
-__Specifies whether the legend is opened by default on initial loading of the map for small, medium, and large viewports__
+[back to search](#search)
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| large | boolean | Whether the legend is opened by default on initial loading of the map for large viewports |  |
-| medium | boolean | Whether the legend is opened by default on initial loading of the map for medium viewports |  |
-| small | boolean | Whether the legend is opened by default on initial loading of the map for small viewports |  |
+>## Services : search : disabledSearches
 
-*****
+**Be cautious, the types of search identified in the array will be enabled in the viewer.**
 
-## filterIsOpen
+```js
+        "search": {
+            "disabledSearches": ["NTS","LAT/LNG"],
+            ...
+        }
+```
 
-#### Type: object
+[back to search](#search)
 
-__Specifies whether the filter panel is opened by default on initial loading of the map for small, medium, and large viewports__
+>## Services : search : serviceUrls
 
-Required: id
+Default search services are provided by Natural Resources Canada and cover Canadian territories. You can find more information about thoses services here:
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| id | string | The id of the layer for referencing within the viewer |  |
-| large | boolean | Whether the filter panel is opened by default on initial loading of the map for large viewports |  |
-| medium | boolean | Whether the filter panel is opened by default on initial loading of the map for medium viewports |  |
-| small | boolean | Whether the filter panel is opened by default on initial loading of the map for small viewports |  |
+[GeoLocation API](https://www.nrcan.gc.ca/earth-sciences/geography/topographic-information/free-data-geogratis/geogratis-web-services/17216#g3): **"geoLocation"** and **"geoSuggets"**
 
-*****
+[GeoNames API](https://www.nrcan.gc.ca/earth-sciences/geography/place-names/tools-applications/9249): **"geoNames"**, **"provinces"** and **"types"**
 
-## widgetsWidget
+```js
+    "search": {
+        "serviceUrls":{
+            "geoNames":"https://geogratis.gc.ca/services/geoname/en/geonames.json",
+            "geoLocation":"https://geogratis.gc.ca/services/geolocation/en/locate?q=",
+            "geoSuggest":"https://geogratis.gc.ca/services/geolocation/en/suggest?q=",
+            "provinces":"https://geogratis.gc.ca/services/geoname/en/codes/province.json",
+            "types":"https://geogratis.gc.ca/services/geoname/en/codes/concise.json"
+        },
+        ...
+    }
+```
 
-#### Type: object
+[back to serviceUrls](#search--serviceurls)
 
-__FIXME__
 
+>## **Services : export**
 
-*****
+```js
+    "services"{
+        ...,
+        "export": {
+            "title": {...},
+            "map": {...},
+            "mapElements": {...},
+            "legend": {...},
+            "footnote": {...},
+            "timestamp": {...}
+        },
+        ...
+    }
+```
 
-## services
+Accessing export dialog window
 
-#### Type: object
+![Access](./images/services-export-access.gif)
 
-__A set of service endpoints used by the viewer__
+Accessing the export settings can be done through the settings button ![Settings-buttons](./images/services-export-settings-button.PNG). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
 
-Required: serviceUrls
+![Settings](./images/services-export-settings.PNG)
 
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| proxyUrl | string | An optional proxy to be used for dealing with same-origin issues.  URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers. |  |
-| exportMapUrl | string | An ESRI service endpoint for generating map images.  Should point directly to an endpoint that can be consumed by ESRI PrintTask. |  |
-| geometryUrl | string | A URL to an ESRI ArcGIS geometry service REST endpoint. |  |
-| googleAPIKey | string | Google API key to enable geo location and share link shortening. |  |
-| [geolocation](#geolocation) | object | FIXME |  |
-| [coordInfo](#coordinfo) | object | FIXME |  |
-| [print](#print) | object | FIXME |  |
-| [search](#search) | object | Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls |  |
-| [export](#export) | object | Export properties |  |
+[back to export](#export)
 
-*****
+>## Services : export : title
 
-## geolocation
+```js
+    "export": {
+      ...,
+      "title": {
+        "isSelectable": true,
+        "isSelected": true,
+        "value": "Title"
+      },
+      ...
+    }
+```
+![title](./images/services-export-title.PNG)
 
-#### Type: object
+[back to title](#export--title)
 
-__FIXME__
+>## Services : export : map
 
+```js
+    "export": {
+      ...,
+      "map": {
+        "isSelectable": true,
+        "isSelected": true
+      },
+      ...
+    }
+```
+![map](./images/services-export-map.PNG)
 
-*****
+[back to map](#export--map)
 
-## coordInfo
+>## Services : export : mapElements
 
-#### Type: object
+```js
+    "export": {
+      ...,
+      "mapElements": {
+        "isSelectable": true,
+        "isSelected": true
+      },
+      ...
+    }
+```
+![mapElements](./images/services-export-mapElements.PNG)
 
-__FIXME__
+[back to mapElements](#export--mapelements)
 
+>## Services : export : legend
 
-*****
+```js
+    "export": {
+      ...,
+      "legend": {
+        "isSelectable": true,
+        "isSelected": true
+      },
+      ...
+    }
+```
+![legend](./images/services-export-legend.PNG)
 
-## print
+[back to legend](#export--legend)
 
-#### Type: object
+>## Services : export : footnote
 
-__FIXME__
+```js
+    "export": {
+      ...,
+      "footnote": {
+        "isSelectable": true,
+        "isSelected": true
+      },
+      ...
+    }
+```
+![footnote](./images/services-export-footnote.PNG)
 
+[back to footnote](#export--footnote)
 
-*****
+>## Services : export : timestamp
 
-## search
+```js
+    "export": {
+      ...,
+      "timestamp": {
+        "isSelectable": true,
+        "isSelected": false
+      },
+      ...
+    }
+```
+![timestamp](./images/services-export-timestamp.PNG)
 
-#### Type: object
-
-__Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls__
-
-Required: serviceUrls
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| disabledSearches | array | Disable specific types of searches including NTS, FSA, or LAT/LNG |  |
-| [serviceUrls](#serviceurls) | object | Service endpoint urls |  |
-Allowed disabledSearches: ENUM(NTS, FSA, LAT/LNG)
-
-
-*****
-
-## disabledSearches:undefined
-
-#### Type: string
-
-__add description to json file__
-
-Allowed: ENUM(NTS, FSA, LAT/LNG)
-
-
-*****
-
-## serviceUrls
-
-#### Type: object
-
-__Service endpoint urls__
-
-Required: geoNames, geoLocation, geoSuggest, provinces, types
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| geoNames | string | Endpoint url for geoNames service |  |
-| geoLocation | string | Endpoint url for geoLocation service |  |
-| geoSuggest | string | Endpoint url for geoSuggest service |  |
-| provinces | string | Endpoint url for provinces service |  |
-| types | string | Endpoint url for types service |  |
-
-*****
-
-## export
-
-#### Type: object
-
-__Export properties__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| [title](#title) | object | This is the initial configuration for an export component. |  |
-| [map](#map) | object | This is the initial configuration for an export component. |  |
-| [mapElements](#mapelements) | object | This is the initial configuration for an export component. |  |
-| [legend](#legend) | object | This is the initial configuration for an export component. |  |
-| [footnote](#footnote) | object | This is the initial configuration for an export component. |  |
-| [timestamp](#timestamp) | object | This is the initial configuration for an export component. |  |
-
-*****
-
-## title
-
-#### Type: object
-
-__This is the initial configuration for an export component.__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| isSelected | boolean | Indicates if the component is selected and included in the export graphic. |  |
-| isSelectable | boolean | Indicates if the component can be included or excluded from the export graphic by the user. |  |
-| value | string | Value to be passed to the generation function of this export component. |  |
-
-*****
-
-## map
-
-#### Type: object
-
-__This is the initial configuration for an export component.Core map properties (extent sets, levels of detail)__
-
-Required: tileSchemas, baseMaps
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| isSelected | boolean | Indicates if the component is selected and included in the export graphic. |  |
-| isSelectable | boolean | Indicates if the component can be included or excluded from the export graphic by the user. |  |
-| value | string | Value to be passed to the generation function of this export component. |  |
-| extentSets | array | The default, full and maximum extents of the map | Ceci est un exemple |
-| lodSets | array | The levels of detail (zoom scales) available for the map |  |
-| tileSchemas | array | A unique combination of an LoD and an extent set (each basemap must fit into a tile schema) |  |
-| [components](#components) | object |  |  |
-| initialBasemapId | string | Initial basemap to load. If not supplied viewer will select any basemap. |  |
-| baseMaps | array | A list of basemaps to be made available via the basemap selector. |  |
-| layers | array |  |  |
-| [legend](#legend) | undefined | A structured or automatically generated legend |  |
-
-*****
-
-## mapElements
-
-#### Type: object
-
-__This is the initial configuration for an export component.__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| isSelected | boolean | Indicates if the component is selected and included in the export graphic. |  |
-| isSelectable | boolean | Indicates if the component can be included or excluded from the export graphic by the user. |  |
-| value | string | Value to be passed to the generation function of this export component. |  |
-
-*****
-
-## footnote
-
-#### Type: object
-
-__This is the initial configuration for an export component.__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| isSelected | boolean | Indicates if the component is selected and included in the export graphic. |  |
-| isSelectable | boolean | Indicates if the component can be included or excluded from the export graphic by the user. |  |
-| value | string | Value to be passed to the generation function of this export component. |  |
-
-*****
-
-## timestamp
-
-#### Type: object
-
-__This is the initial configuration for an export component.__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| isSelected | boolean | Indicates if the component is selected and included in the export graphic. |  |
-| isSelectable | boolean | Indicates if the component can be included or excluded from the export graphic by the user. |  |
-| value | string | Value to be passed to the generation function of this export component. |  |
-
-*****
-
-## extentSets:undefined
-
-#### Type: object
-
-__add description to json file__
-
-Required: id, default, spatialReference
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| id | string |  |  |
-| [spatialReference](#spatialreference) | object |  |  |
-| [default](#default) | object |  |  |
-| [full](#full) | object |  |  |
-| [maximum](#maximum) | object |  |  |
-
-*****
-
-## spatialReference
-
-#### Type: object
-
-__add description to json file__
-
-Required any of: wkid, vcsWkid, latestWkid, latestVcsWkid, wkt, wkid, vcsWkid, latestWkid, latestVcsWkid, wkt
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| wkid | number |  |  |
-| vcsWkid | number |  |  |
-| latestWkid | number |  |  |
-| latestVcsWkid | number |  |  |
-| wkt | string |  |  |
-
-*****
-
-## full
-
-#### Type: object
-
-__add description to json file__
-
-Required: xmin, ymin, xmax, ymax
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| xmin | number |  |  |
-| ymin | number |  |  |
-| xmax | number |  |  |
-| ymax | number |  |  |
-
-*****
-
-## maximum
-
-#### Type: object
-
-__add description to json file__
-
-Required: xmin, ymin, xmax, ymax
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| xmin | number |  |  |
-| ymin | number |  |  |
-| xmax | number |  |  |
-| ymax | number |  |  |
-
-*****
-
-## lodSets:undefined
-
-#### Type: object
-
-__add description to json file__
-
-Required: id, lods
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| id | string |  |  |
-| lods | array | Level of details for a specific tile schema |  |
-
-*****
-
-## lods:undefined
-
-#### Type: object
-
-__add description to json file__
-
-Required: level, resolution, scale
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| level | number |  |  |
-| resolution | number |  |  |
-| scale | number |  |  |
-
-*****
-
-## tileSchemas:undefined
-
-#### Type: object
-
-__add description to json file__
-
-Required: extentSetId, lodSetId, id, name
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| id | string | A unique id identifying a tile schema (combination of an extent set and a zoom scale) |  |
-| name | string | The name to display in the basemap selector for the set of basemaps referencing this schema |  |
-| extentSetId | string | The extent set to be used for this basemap (should reference map.extentSets.id) |  |
-| lodSetId | string | Optional.  The level of details set to be used for this basemap (should reference map.lod.id) |  |
-
-*****
-
-## components
-
-#### Type: object
-
-__add description to json file__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| [geoSearch](#geosearch) | object |  |  |
-| [mouseInfo](#mouseinfo) | object |  |  |
-| [northArrow](#northarrow) | object |  |  |
-| [overviewMap](#overviewmap) | object |  |  |
-| [scaleBar](#scalebar) | object |  |  |
-| [basemap](#basemap) | object |  |  |
-
-*****
-
-## geoSearch
-
-#### Type: object
-
-__add description to json file__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| showGraphic | boolean |  |  |
-| showInfo | boolean |  |  |
-
-*****
-
-## mouseInfo
-
-#### Type: object
-
-__add description to json file__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| [spatialReference](#spatialreference) | object |  |  |
-
-*****
-
-## northArrow
-
-#### Type: object
-
-__add description to json file__
-
-
-*****
-
-## overviewMap
-
-#### Type: object
-
-__add description to json file__
-
-
-*****
-
-## scaleBar
-
-#### Type: object
-
-__add description to json file__
-
-
-*****
-
-## basemap
-
-#### Type: object
-
-__add description to json file__
-
-
-*****
-
-## baseMaps:undefined
-
-#### Type: object
-
-__add description to json file__
-
-Required: id, name, description, layers, altText, thumbnailUrl, tileSchemaId
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| id | string | A unique identifier for the basemap |  |
-| name | string | Name of the basemap used for labeling |  |
-| description | string | Description of the basemap. Will be visible when basemap selector is expanded.Description of the basemap. Will be visible when basemap selector is expanded. |  |
-| typeSummary | string | Optional base map type. This is descriptive only, and will be shown in the basemap selector. |  |
-| altText | string | Alt text for the basemap thumbnail image.Alt text for the basemap thumbnail image. |  |
-| thumbnailUrl | string | Path to image file to display in the basemap selector. |  |
-| tileSchemaId | string | The tile schema for this basemap (should reference map.tileSchemas.id) |  |
-| layers | array | A set of URLs which should be composited to form a basemap entry |  |
-| [attribution](#attribution) | object |  |  |
-| [zoomLevels](#zoomlevels) | object |  |  |
-
-*****
-
-## layers:undefined
-
-#### Type: stringundefined
-
-__add description to json file__
-
-
-*****
-
-## attribution
-
-#### Type: object
-
-__add description to json file__
-
-Required: text, logo
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| [text](#text) | object |  |  |
-| [logo](#logo) | object |  |  |
-
-*****
-
-## text
-
-#### Type: object
-
-__add description to json file__
-
-Required: enabled
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| enabled | boolean |  |  |
-| value | string | Optional. Contains the attribution value. If empty, it will use copyright text from the server. |  |
-
-*****
-
-## logo
-
-#### Type: object
-
-__add description to json file__
-
-Required: enabled
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| enabled | boolean |  |  |
-| value | string | URL for the image. |  |
-| link | string | URL to go to when clicked. |  |
-
-*****
-
-## zoomLevels
-
-#### Type: object
-
-__add description to json file__
-
-| Name    | Type    | Description | Example |
-| ------- | ------- | ----------- | ------- |
-| min | number |  |  |
-| max | number |  |  |
-
-*****
-
-This is a work in progress.
-
-Documentation generated by [jsonschema-md](https://github.com/joxoo/jsonschema-md#jsonschema-md) and [@ChrisLatRNCan](https://github.com/ChrisLatRNCan) :open_hands:.
-
+[back to timestamp](#export--timestamp)
