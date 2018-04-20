@@ -82,7 +82,7 @@ User Interface configuration
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| *string* | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | Yes | - |
+| *string* | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | ✔️  | - |
 
 >### [ui:_**title**_](#ui--title)
 >>An optional title to be used in the place of the default viewer title.
