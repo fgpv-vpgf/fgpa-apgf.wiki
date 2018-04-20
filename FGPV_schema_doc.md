@@ -170,49 +170,6 @@ User Interface configuration
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *array* | `["fullscreen", "geoLocator", "home", "help"]` | `["home", "help", "fullscreen", "geoSearch", "sideMenu", "layers"]` | UI/Navigation | - | - |
 
->### sideMenu
-
-| Type | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : sideMenu**_](#ui--sidemenu) | *object* | Specifies which options are available in the left side menu. ||| UI/Side Menu | - | - |
-| **sideMenu : logo** | *boolean* | Indicates if the logo should be shown in the left side menu. | `true` | `true` | UI/Side Menu | Yes | - |
-| **sideMenu : items** | *array* | Side Menu set of buttons. Divide the menu using array symbols _**[]**_.  Possible values are _**"layers", "basemap", "geoSearch", "about", "fullscreen", "export", "share", "touch", "help", "language", "plugins"**_| `[["layers", "basemap"], ["fullscreen", "export", "share", "touch", "help", "about"], ["language"], ["plugins"]]` |`[["layers", "basemap"], ["fullscreen", "export", "about"], ["language"]]`| UI/Side Menu | - | - |
-
->### about
-
-| Type | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- |
-| _**about**_ | *object* | Specifies the location/content of the about section. ||| UI/Side Menu | - | - |
-| **about : content** | *string* | The content of the about section. | - | `"This is about about"` | UI/Side Menu | - | - |
-| **about : folderName** | *string* | The folder which contains the content for the about section. | - | `\aboutIsHere\` | UI/Side Menu | - | - |
-
-| Type | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- |
-| _**help**_ | *object* | Specifies details for the Help section. ||| UI/Side Menu | Yes | - |
-| **help : folderName** | *string* | Help folder name which contains the help description and images. || `\HelpIsHere\` | UI/Side Menu | Yes | Yes |
-
->### legend
-
-| Type | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- |
-| _**legend**_ | *object* | Specifies options for the legend like reordering, importing, etc. ||| UI/General | - | - |
-| **legend : reorderable** | *boolean* | Specifies if the items in the legend can be reordered; structured legend ignores this property. | `true` | `true` | UI/General | - | - |
-| **legend : allowImport** | *boolean* | Specifies if the user-added layers are allowed. | `true` | `true` | UI/General | - | - |
-| _**legend : isOpen**_ | *object* | Specifies whether the legend is opened by default on initial loading of the map for small, medium, and large viewports. ||| UI/General | - | - |
-| **isOpen : large** | *boolean* | Whether the legend is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | - | - |
-| **isOpen : medium** | *boolean* | Whether the legend is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | - | - |
-| **isOpen : small** | *boolean* | Whether the legend is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | - | - |
-
->### tableIsOpen
-
-| Type | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- |
-| _**tableIsOpen**_ | *object* | A set of service endpoints used by the viewer. ||| UI/General | Yes | - |
-| **id** | *string* | The id of the layer for referencing within the viewer. | - | `"mylayerID"` | UI/General | Yes | Yes |
-| **large** | *boolean* | Whether the table panel is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | Yes | - |
-| **medium** | *boolean* | Whether the table panel is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | Yes | - |
-| **small** | *boolean* | Whether the table panel is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | Yes | - |
-
 [back to UI top](#UI)
 
 # **Services**
