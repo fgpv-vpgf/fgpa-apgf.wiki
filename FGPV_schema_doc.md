@@ -64,85 +64,137 @@ User Interface configuration
 ```
 
 >## **ui**
+>>User Interface configuration.
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **ui** | *object* | User Interface configuration. ||| UI | - | - |
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI | - | - |
 
->### fullscreen
+>### [ui:_**fullscreen**_](#ui--fullscreen)
+>>Indicates viewer takes up entire viewport.
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : fullscreen**_](#ui--fullscreen) | *boolean* | Indicates viewer takes up entire viewport. | `false` | `false` | UI/General | - | - |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `false` | `false` | UI/General | - | - |
 
->### logoUrl
+>### [ui:_**logoUrl**_](#ui--logourl)
+>>An optional image to be used in the place of the default viewer logo.
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : logoUrl**_](#ui--logourl) | *string* | An optional image to be used in the place of the default viewer logo. | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | Yes | - |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | Yes | - |
 
->### title
+>### [ui:_**title**_](#ui--title)
+>>An optional title to be used in the place of the default viewer title.
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : title**_](#ui--title) | *string* | An optional title to be used in the place of the default viewer title. | - | `My custom title` | UI/Side Menu | - | - |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - | `My custom title` | UI/Side Menu | - | - |
 
->### restrictNavigation
+>### [ui:_**restrictNavigation**_](#ui--restrictnavigation)
+>>Will restrict the user from panning beyond the maximum extent.
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : restrictNavigation**_](#ui--restrictnavigation) | *boolean* | Will restrict the user from panning beyond the maximum extent. | `false` | `false` | UI/Navigation | - | - |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `false` | `false` | UI/Navigation | - | - |
 
->### failureFeedback
+***
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : failureFeedback**_](#ui--failurefeedback) | *object* | Failure information. ||| UI/General | Yes | - |
-| **failureFeedback : failureMessage** | *string* | An optional message to be used in place of the failure message | - |`"That's a fail :-("`| UI/General | Yes | - |
-| **failureFeedback : failureImageUrl** | *string* | An optional image to be used in place of the failure Image. | - | `"https://path2Image/MyFailureImage.gif"` | UI/General | Yes | - |
+>### [ui:_**failureFeedback**_](#ui--failurefeedback)
+>>Failure information.
 
->### appBar
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/General | Yes | - |
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : appBar**_](#ui--appbar) | *object* | Provides configuration to the main app toolbar. If not supplied, the default appbar controls are displayed. To completely hide the toolbar, provide the following: { sideMenu: false, geoSearch: false, layers: false }. ||| UI/Application Bar | - | - |
-| **appBar : sideMenu** | *boolean* | Shows the side menu button in the main app toolbar. | `true` | `true` | UI/Application Bar | - | - |
-| **appBar : geoSearch** | *boolean* | Shows the geosearch button in the main app toolbar. The button will be hidden if geosearch component is disabled or no search service URLs are provided. | `true` | `true` | UI/Application Bar | - | - |
-| **appBar : basemap** | *boolean* | Shows the basemap selector button in the main app toolbar. | `true` | `true` | UI/Application Bar | - | - |
-| **appBar : layers** | *boolean* | Shows the layers button in the main app toolbar. | `true` | `true` | UI/Application Bar | - | - |
+>ui:failureFeedback:_**failureMessage**_
+>>An optional message to be used in place of the failure message.
 
->### navBar
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - |`"That's a fail :-("`| UI/General | Yes | - |
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**ui : navBar**_](#ui--navbar) | *object* | Provides configuration to the nav bar. If not supplied the default nav bar buttons are shown. ||| UI/Navigation | - | - |
-| **navBar : extra** | *array* | Set visible navigation bar buttons. Possible values: _**"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"**_ | `["fullscreen", "geoLocator", "home", "help"]` | `["home", "help", "fullscreen", "geoSearch", "sideMenu", "layers"]` | UI/Navigation | - | - |
+>ui:failureFeedback:_**failureImageUrl**_
+>>An optional image to be used in place of the failure Image.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - | `"https://path2Image/MyFailureImage.gif"` | UI/General | Yes | - |
+
+>### [ui:_**appBar**_](#ui--appbar)
+>>Provides configuration to the main app toolbar. If not supplied, the default appbar controls are displayed. To completely hide the toolbar, provide the following: { sideMenu: false, geoSearch: false, layers: false }.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/Application Bar | - | - |
+
+>appBar:_**sideMenu**_
+>>Shows the side menu button in the main app toolbar.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `true` | `true` | UI/Application Bar | - | - |
+
+>appBar:_**geoSearch**_
+>>Shows the geosearch button in the main app toolbar. The button will be hidden if geosearch component is disabled or no search service URLs are provided.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `true` | `true` | UI/Application Bar | - | - |
+
+>appBar:_**basemap**_
+>>Shows the basemap selector button in the main app toolbar.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean*  | `true` | `true` | UI/Application Bar | - | - |
+
+>appBar:_**layers**_
+>> Shows the layers button in the main app toolbar.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `true` | `true` | UI/Application Bar | - | - |
+
+>### [ui:_**navBar**_](#ui--navbar)
+>>Provides configuration to the nav bar. If not supplied the default nav bar buttons are shown.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/Navigation | - | - |
+
+>navBar:_**extra**_
+>>Set visible navigation bar buttons. Possible values: _**"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"**_
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *array* | `["fullscreen", "geoLocator", "home", "help"]` | `["home", "help", "fullscreen", "geoSearch", "sideMenu", "layers"]` | UI/Navigation | - | - |
 
 >### sideMenu
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
 | [_**ui : sideMenu**_](#ui--sidemenu) | *object* | Specifies which options are available in the left side menu. ||| UI/Side Menu | - | - |
 | **sideMenu : logo** | *boolean* | Indicates if the logo should be shown in the left side menu. | `true` | `true` | UI/Side Menu | Yes | - |
 | **sideMenu : items** | *array* | Side Menu set of buttons. Divide the menu using array symbols _**[]**_.  Possible values are _**"layers", "basemap", "geoSearch", "about", "fullscreen", "export", "share", "touch", "help", "language", "plugins"**_| `[["layers", "basemap"], ["fullscreen", "export", "share", "touch", "help", "about"], ["language"], ["plugins"]]` |`[["layers", "basemap"], ["fullscreen", "export", "about"], ["language"]]`| UI/Side Menu | - | - |
 
 >### about
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
 | _**about**_ | *object* | Specifies the location/content of the about section. ||| UI/Side Menu | - | - |
 | **about : content** | *string* | The content of the about section. | - | `"This is about about"` | UI/Side Menu | - | - |
 | **about : folderName** | *string* | The folder which contains the content for the about section. | - | `\aboutIsHere\` | UI/Side Menu | - | - |
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
 | _**help**_ | *object* | Specifies details for the Help section. ||| UI/Side Menu | Yes | - |
 | **help : folderName** | *string* | Help folder name which contains the help description and images. || `\HelpIsHere\` | UI/Side Menu | Yes | Yes |
 
 >### legend
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
 | _**legend**_ | *object* | Specifies options for the legend like reordering, importing, etc. ||| UI/General | - | - |
 | **legend : reorderable** | *boolean* | Specifies if the items in the legend can be reordered; structured legend ignores this property. | `true` | `true` | UI/General | - | - |
 | **legend : allowImport** | *boolean* | Specifies if the user-added layers are allowed. | `true` | `true` | UI/General | - | - |
@@ -153,8 +205,8 @@ User Interface configuration
 
 >### tableIsOpen
 
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
 | _**tableIsOpen**_ | *object* | A set of service endpoints used by the viewer. ||| UI/General | Yes | - |
 | **id** | *string* | The id of the layer for referencing within the viewer. | - | `"mylayerID"` | UI/General | Yes | Yes |
 | **large** | *boolean* | Whether the table panel is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | Yes | - |
@@ -214,109 +266,176 @@ A set of service endpoints used by the viewer.
 ```
 
 >## **services**
+>>A set of service endpoints used by the viewer.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *object* ||| Services | - | - |
+
+>### [services:_**proxyUrl**_](#services--proxyurl)
+>>An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"http://.../ProxyEndPoint"` | Services/Service End Points | Yes | - |
+
+>### [services:_**exportMapUrl**_](#services--exportmapurl)
+>>An ESRI service endpoint for generating map images.  Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"http://.../ExportMapEndPoint"` | Services/Service End Points | Yes | - |
+
+>### [services:_**geometryUrl***_](#services--geometryurl)
+>>A URL to an ESRI ArcGIS geometry service REST endpoint.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"http://.../GeometryEndPoint"` | Services/Service End Points | Yes | - |
+
+>### [services:_**googleAPIKey**_](#services--googleapikey)
+>>Google API key to enable geo location.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"AIzaSyBT6w4TvRdWFhFk35tc"` | Services/Service End Points | Yes | - |
+
+>### [services:_**search**_](#services--search)
+>>Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *object* ||| Services/Geo Search | - | - |
+
+>### [services:search:_**disabledSearches**_](#services--search--disabledSearches)
+>>Enable specific types of searches including: National Topographic System, Postal Code/Foward Sorting Area or Latitude/Longitude (e.g. 58.12;-100.67).
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *array* | `[]` | `["NTS","LAT/LNG"]` | Services/Geo Search | - | - |
+
+>### [services:search:_**serviceUrls**_](#services--search--serviceurls)
+>>Service endpoint urls.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *object* ||| Services/Geo Search | Yes | - |
+
+>### services:serviceUrls:_**geoLocation**_
+>>Endpoint url for geoLocation service.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"https://.../en/locate?q="` | Services/Geo Search | Yes | - |
+
+>### services:serviceUrls:_**geoNames**_
+>>Endpoint url for geoNames service.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"https://.../en/geonames.json"` | Services/Geo Search | Yes | - |
+
+>### services:serviceUrls:_**geoSuggest**_
+>>Endpoint url for geoSuggest service.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"https://.../en/suggest?q="` | Services/Geo Search | Yes | - |
+
+>### services:serviceUrls:_**provinces**_
+>>Endpoint url for provinces service
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"https://.../en/codes/province.json"` | Services/Geo Search | Yes | - |
+
+>### services:serviceUrls:_**types**_
+>>Endpoint url for types service.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `"https://.../en/codes/concise.json"` | Services/Geo Search | Yes | - |
+
+>### [services:_**export**_](#services--export)
+>>Export properties.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | Services/Export Map | - | - |
+
+>### [services:export:_**title**_](#services--export--title)
+>>Export title's properties.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | Services/Export Map | - | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **services** | *object* | A set of service endpoints used by the viewer. ||| Services | - | - |
-
->### proxyUrl
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : proxyUrl**_](#services--proxyurl) | *string* | An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers. | `""` | `"http://.../EndPoint"` | Services/Service End Points | Yes | - |
-
->### exportMapUrl
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : exportMapUrl**_](#services--exportmapurl) | *string* | An ESRI service endpoint for generating map images. Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous. | `""` | `"http://.../EndPoint"` | Services/Service End Points | Yes | - |
-
->### geometryUrl
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : geometryUrl**_](#services--geometryurl) | *string* | A URL to an ESRI ArcGIS geometry service REST endpoint. | `""` | `"http://.../GeometryEndPoint"` | Services/Service End Points | Yes | - |
-
->### googleAPIKey
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : googleAPIKey**_](#services--googleapikey) | *string* | Google API key to enable geo location. | `""` | `"AIzaSyBT6w4TvRdWFhFk35tc"` | Services/Service End Points | Yes | - |
-
->### search
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : search**_](#services--search) | *object* | Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls ||| Services/Geo Search | - | - |
-| **search : disabledSearches** | *array* | Enable specific types of searches including: National Topographic System, Postal Code/Foward Sorting Area or Latitude/Longitude (e.g. 58.12;-100.67) | `[]` | `["NTS","LAT/LNG"]` | Services/Geo Search | - | - |
-
->### search : serviceUrls
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [**search : serviceUrls**](#services--search--serviceurls) | *object* | Service endpoint urls ||| Services/Geo Search | Yes | - |
-| **serviceUrls : geoLocation** | *string* | Endpoint url for geoLocation service | `""` | `"https://.../en/locate?q="` | Services/Geo Search | Yes | - |
-| **serviceUrls : geoNames** | *string* | Endpoint url for geoNames service | `""` | `"https://.../en/geonames.json"` | Services/Geo Search | Yes | - |
-| **serviceUrls : geoSuggest** | *string* | Endpoint url for geoSuggest service | `""` | `"https://.../en/suggest?q="` | Services/Geo Search | Yes | - |
-| **serviceUrls : provinces** | *string* | Endpoint url for provinces service | `""` | `"https://.../en/codes/province.json"` | Services/Geo Search | Yes | - |
-| **serviceUrls : types** | *string* | Endpoint url for types service | `""` | `"https://.../en/codes/concise.json"` | Services/Geo Search | Yes | - |
-
->### export
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**services : export**_](#services--export) | *object* | Export properties. ||| Services/Export Map | - | - |
-
->### export : title
-
-| Name | Type | Description | Default value | Example | Author section | Advance | Required |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**export : title**_](#services--export--title) | *object* | Export title's properties. ||| Services/Export Map | - | - |
 | **title : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **title : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **title : value** | *string* | Value to appear by default | `""` | `"My map title"` | Services/Export Map | - | - |
 
->### export : map
+>### [services:export:_**map**_](#services--export--map)
+>>Map component.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | Services/Export Map | Yes | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**export : map**_](#services--export--map) | *object* | Map component. ||| Services/Export Map | Yes | - |
 | **map : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
 | **map : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
 
->### export : mapElements
+>### [services:export:_**mapElements**_](#services--export--mapelements)
+>>North arrow and scalebar component.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* |  ||| Services/Export Map | - | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**export : mapElements**_](#services--export--mapelements) | *object* | North arrow and scalebar component. ||| Services/Export Map | - | - |
 | **mapElements : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **mapElements : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 
->### export : legend
+>### [services:export:_**legend**_](#services--export--legend)
+>>Legend component.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | Services/Export Map | Yes | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**export : legend**_](#services--export--legend) | *object* | Legend component. ||| Services/Export Map | Yes | - |
 | **legend : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **legend : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 
->### export : footnote
+>### [services:export:_**footnote**_](#services--export--footnote)
+>>Foot notice to add to exported map.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | Services/Export Map | Yes | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**export : footnote**_](#services--export--footnote) | *object* | Foot notice to add to exported map. ||| Services/Export Map | Yes | - |
 | **footnote : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **footnote : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **footnote : value** | *string* | Footnote value to appear by default | `""` | `"This is a foot notice"` | Services/Export Map | - | - |
 
->### export : timestamp
+>### [services:export:_**timestamp**_](#services--export--timestamp)
+>>Timestamp component.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | Services/Export Map | - | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [_**export : timestamp**_](#services--export--timestamp) | *object* | Timestamp component. ||| Services/Export Map | - | - |
 | **timestamp : isSelectable**| *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | **timestamp : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-
 
 [back to Services top](#services)
 
@@ -353,11 +472,11 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-[back to fullscreen](#fullscreen)
+[back to fullscreen](#uifullscreen)
 
 >## **ui : logoUrl**
 
-**Note:** if you want your custom logo to be shown, you have to set **"sideMenu" {"logo": true}** (see [sideMenu](#sidemenu))
+**Note:** if you want your custom logo to be shown, you have to set **"sideMenu" {"logo": true}** (see [sideMenu](#uisidemenu))
 
 ```js
     "ui"{
@@ -367,9 +486,9 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![logoUrl](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-logo.png)
+![logoUrl](./images/ui-logo.png)
 
-[back to logoUrl](#logourl)
+[back to logoUrl](#uilogourl)
 
 >## **ui : title**
 
@@ -381,9 +500,9 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-title.png)
+![title](./images/ui-title.png)
 
-[back to title](#title)
+[back to title](#uititle)
 
 >## **ui : restrictNavigation**
 
@@ -395,7 +514,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-[back to restrictNavigation](#restrictnavigation)
+[back to restrictNavigation](#uirestrictnavigation)
 
 >## **ui : failureFeedback**
 
@@ -410,9 +529,9 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![failureFeedback](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-failurefeedback.gif)
+![failureFeedback](./images/ui-failurefeedback.gif)
 
-[back to failureFeedback](#failurefeedback)
+[back to failureFeedback](#uifailurefeedback)
 
 >## **ui : appBar**
 
@@ -433,9 +552,9 @@ The application bar could be found at the top left corner of the viewer.
 
 Putting false to an element will hide it.
 
-![appBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-appBar.PNG)
+![appBar](./images/ui-appBar.PNG)
 
-[back to appBar](#appbar)
+[back to appBar](#uiappbar)
 
 >## **ui : navBar**
 
@@ -451,9 +570,9 @@ The application bar could be found at the bottom right corner of the viewer.
     }
 ```
 
-![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-navBar.PNG)
+![navBar](./images/ui-navBar.PNG)
 
-[back to navBar](#navbar)
+[back to navBar](#uinavbar)
 
 >## **services : proxyUrl**
 
@@ -467,7 +586,7 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-[back to proxyUrl](#proxyurl)
+[back to proxyUrl](#servicesproxyurl)
 
 >## **services : exportMapUrl**
 
@@ -484,9 +603,9 @@ You can find more information about **exporting map to image services** [here](h
 
 This service is used when you push the **DOWNLOAD** button of the [export](#services--export) dialog window.
 
-![download](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-download.PNG)
+![download](./images/services-export-download.PNG)
 
-[back to exportMapUrl](#exportmapurl)
+[back to exportMapUrl](#servicesexportmapurl)
 
 >## **services : geometryUrl**
 
@@ -500,7 +619,7 @@ You can find more information about the **geometry services** [here](https://dev
     }
 ```
 
-[back to geometryUrl](#geometryurl)
+[back to geometryUrl](#servicesgeometryurl)
 
 
 >## **services : googleAPIKey**
@@ -515,7 +634,7 @@ You can find more information about the **google API Key service** [here](https:
     }
 ```
 
-[back to googleAPIKey](#googleapikey)
+[back to googleAPIKey](#servicesgoogleapikey)
 
 
 >## **services : search**
@@ -530,11 +649,12 @@ You can find more information about the **google API Key service** [here](https:
         ...
     }
 ```
+
 Searches can be done through the search bar.
 
-![search](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-search.PNG)
+![search](./images/services-search.PNG)
 
-[back to search](#search)
+[back to search](#servicessearch)
 
 >## services : search : disabledSearches
 
@@ -547,7 +667,7 @@ Searches can be done through the search bar.
         }
 ```
 
-[back to search](#search)
+[back to search](#servicessearchdisabledSearches)
 
 >## services : search : serviceUrls
 
@@ -570,7 +690,7 @@ Default search services are provided by Natural Resources Canada and cover Canad
     }
 ```
 
-[back to serviceUrls](#search--serviceurls)
+[back to serviceUrls](#servicessearchserviceurls)
 
 
 >## **services : export**
@@ -592,13 +712,13 @@ Default search services are provided by Natural Resources Canada and cover Canad
 
 Accessing export dialog window
 
-![Access](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-access.gif)
+![Access](./images/services-export-access.gif)
 
-Accessing the export settings can be done through the settings button ![Settings-buttons](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-settings-button.PNG). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
+Accessing the export settings can be done through the settings button ![Settings-buttons](./images/services-export-settings-button.PNG). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
 
-![Settings](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-settings.PNG)
+![Settings](./images/services-export-settings.PNG)
 
-[back to export](#export)
+[back to export](#servicesexport)
 
 >## services : export : title
 
@@ -613,9 +733,9 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-title.PNG)
+![title](./images/services-export-title.PNG)
 
-[back to title](#export--title)
+[back to title](#servicesexporttitle)
 
 >## services : export : map
 
@@ -629,9 +749,9 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![map](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-map.PNG)
+![map](./images/services-export-map.PNG)
 
-[back to map](#export--map)
+[back to map](#servicesexportmap)
 
 >## services : export : mapElements
 
@@ -645,9 +765,9 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![mapElements](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-mapElements.PNG)
+![mapElements](./images/services-export-mapElements.PNG)
 
-[back to mapElements](#export--mapelements)
+[back to mapElements](#servicesexportmapelements)
 
 >## services : export : legend
 
@@ -661,9 +781,9 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![legend](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-legend.PNG)
+![legend](./images/services-export-legend.PNG)
 
-[back to legend](#export--legend)
+[back to legend](#servicesexportlegend)
 
 >## services : export : footnote
 
@@ -677,9 +797,9 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![footnote](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-footnote.PNG)
+![footnote](./images/services-export-footnote.PNG)
 
-[back to footnote](#export--footnote)
+[back to footnote](#servicesexportfootnote)
 
 >## services : export : timestamp
 
@@ -693,6 +813,6 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-timestamp.PNG)
+![timestamp](./images/services-export-timestamp.PNG)
 
-[back to timestamp](#export--timestamp)
+[back to timestamp](#servicesexporttimestamp)
