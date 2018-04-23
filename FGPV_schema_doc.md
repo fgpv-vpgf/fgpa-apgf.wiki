@@ -175,56 +175,6 @@ User Interface configuration
 # **Services**
 
 A set of service endpoints used by the viewer.
-```js
-"services": {
-    "proxyUrl": ...,
-    "exportMapUrl": ...,
-    "geometryUrl": ...,
-    "googleAPIKey": ...,
-    "search": {
-        "disabledSearches": [...],
-        "serviceUrls": {
-            "geoNames": ...,
-            "geoLocation": ...,
-            "geoSuggest": ...,
-            "provinces": ...,
-            "types": ...,
-        }
-    },
-    "export": {
-        "title": {
-            "isSelected": ...,
-            "isSelectable": ...,
-            "value": ...
-        },
-        "map": {
-            "isSelected": ...,
-            "isSelectable": ...
-        },
-        "mapElements": {
-            "isSelected": ...,
-            "isSelectable": ...
-        },
-        "legend": {
-            "isSelected": ...,
-            "isSelectable": ...
-        },
-        "footnote": {
-            "isSelected": ...,
-            "isSelectable": ...,
-            "value": ...
-        },
-        "timestamp": {
-            "isSelected": ...,
-            "isSelectable": ...
-        }
-    }
-}
-```
-
-# **Services**
-
-A set of service endpoints used by the viewer.
 
 >### **Services JSON tree**
 
