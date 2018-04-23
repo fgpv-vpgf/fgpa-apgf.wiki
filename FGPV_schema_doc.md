@@ -443,7 +443,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![logoUrl](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-logo.png)
+![logoUrl](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-logo.png)
 
 [back to logoUrl](#uilogourl)
 
@@ -457,7 +457,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-title.png)
+![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-title.png)
 
 [back to title](#uititle)
 
@@ -486,7 +486,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-![failureFeedback](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-failurefeedback.gif)
+![failureFeedback](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-failurefeedback.gif)
 
 [back to failureFeedback](#uifailurefeedback)
 
@@ -509,7 +509,7 @@ The application bar could be found at the top left corner of the viewer.
 
 Putting false to an element will hide it.
 
-![appBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-appBar.PNG)
+![appBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-appBar.PNG)
 
 [back to appBar](#uiappbar)
 
@@ -527,7 +527,7 @@ The application bar could be found at the bottom right corner of the viewer.
     }
 ```
 
-![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/ui-navBar.PNG)
+![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-navBar.PNG)
 
 [back to navBar](#uinavbar)
 
@@ -560,7 +560,7 @@ You can find more information about **exporting map to image services** [here](h
 
 This service is used when you push the **DOWNLOAD** button of the [export](#services--export) dialog window.
 
-![download](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-download.PNG)
+![download](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-download.PNG)
 
 [back to exportMapUrl](#servicesexportmapurl)
 
@@ -609,7 +609,7 @@ You can find more information about the **google API Key service** [here](https:
 
 Searches can be done through the search bar.
 
-![search](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-search.PNG)
+![search](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-search.PNG)
 
 [back to search](#servicessearch)
 
@@ -669,11 +669,11 @@ Default search services are provided by Natural Resources Canada and cover Canad
 
 Accessing export dialog window
 
-![Access](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-access.gif)
+![Access](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-access.gif)
 
-Accessing the export settings can be done through the settings button ![Settings-buttons](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-settings-button.PNG). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
+Accessing the export settings can be done through the settings button ![Settings-buttons](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings-button.PNG). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
 
-![Settings](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-settings.PNG)
+![Settings](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings.PNG)
 
 [back to export](#servicesexport)
 
@@ -690,7 +690,7 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-title.PNG)
+![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-title.PNG)
 
 [back to title](#servicesexporttitle)
 
@@ -706,7 +706,7 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![map](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-map.PNG)
+![map](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-map.PNG)
 
 [back to map](#servicesexportmap)
 
@@ -722,7 +722,7 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![mapElements](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-mapElements.PNG)
+![mapElements](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-mapElements.PNG)
 
 [back to mapElements](#servicesexportmapelements)
 
@@ -738,7 +738,7 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![legend](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-legend.PNG)
+![legend](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-legend.PNG)
 
 [back to legend](#servicesexportlegend)
 
@@ -754,7 +754,7 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![footnote](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-footnote.PNG)
+![footnote](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-footnote.PNG)
 
 [back to footnote](#servicesexportfootnote)
 
@@ -770,6 +770,6 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/src/locales/help/images/services-export-timestamp.PNG)
+![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-timestamp.PNG)
 
 [back to timestamp](#servicesexporttimestamp)
