@@ -222,12 +222,67 @@ A set of service endpoints used by the viewer.
 }
 ```
 
+# **Services**
+
+A set of service endpoints used by the viewer.
+
+>### **Services JSON tree**
+
+&emsp; [**"services"**](#services): **{**<br/>
+&emsp;&emsp;&emsp; ["proxyUrl"](#servicesproxyurl): ...,<br/>
+&emsp;&emsp;&emsp; ["exportMapUrl"](#servicesexportuapurl): ...,<br/>
+&emsp;&emsp;&emsp; ["geometryUrl"](#servicesgeometryurl): ...,<br/>
+&emsp;&emsp;&emsp; ["googleAPIKey"](#servicesgoogleapikey): ...,<br/>
+&emsp;&emsp;&emsp; [**"search"**](#servicessearch): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["disabledSearches"](#servicessearchdisabledsearches): [...],<br/>
+&emsp;&emsp;&emsp;&emsp; ["serviceUrls"](#servicessearchserviceurls): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;     ["geoNames"](#servicessearchserviceurlsgeonames): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;     ["geoLocation"](#servicessearchserviceurlsgeolocation): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;     ["geoSuggest"](#servicessearchserviceurlsgeosuggest): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;     ["provinces"](#servicessearchserviceurlsprovinces): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;     ["types"](#servicessearchserviceurlstypes): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; }<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"export"**](#servicesexport): {<br/>
+&emsp;&emsp;&emsp;&emsp;     ["title"](#servicesexporttitle): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexporttitle): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexporttitle): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["value"](#servicesexporttitle): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     },<br/>
+&emsp;&emsp;&emsp;&emsp;     ["map"](#servicesexportmap): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexportmap): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexportmap): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     },<br/>
+&emsp;&emsp;&emsp;&emsp;     ["mapElements"](#servicesexportmapelements): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexportmapelements): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexportmapelements): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     },<br/>
+&emsp;&emsp;&emsp;&emsp;     ["legend"](#servicesexportlegend): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexportlegend): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexportlegend): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     },<br/>
+&emsp;&emsp;&emsp;&emsp;     ["footnote"](#servicesexportfootnote): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexportfootnote): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexportfootnote): ...<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["value"](#servicesexportfootnote): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     },<br/>
+&emsp;&emsp;&emsp;&emsp;     ["timestamp"](#servicesexporttimestamp): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexporttimestamp): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexporttimestamp): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     }<br/>
+&emsp;&emsp;&emsp; }<br/>
+&emsp; *}*
+
+>## **Services properties and definitions**
+
 >## **services**
 >>A set of service endpoints used by the viewer.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *object* ||| Services | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:_**proxyUrl**_](#services--proxyurl)
 >>An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers.
@@ -236,6 +291,8 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"http://.../ProxyEndPoint"` | Services/Service End Points | Yes | - |
 
+[:arrow_up: back to Services](#services-json-tree)
+
 >### [services:_**exportMapUrl**_](#services--exportmapurl)
 >>An ESRI service endpoint for generating map images.  Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous.
 
@@ -243,12 +300,16 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"http://.../ExportMapEndPoint"` | Services/Service End Points | Yes | - |
 
->### [services:_**geometryUrl***_](#services--geometryurl)
+[:arrow_up: back to Services](#services-json-tree)
+
+>### [services:_**geometryUrl**_](#services--geometryurl)
 >>A URL to an ESRI ArcGIS geometry service REST endpoint.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"http://.../GeometryEndPoint"` | Services/Service End Points | Yes | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:_**googleAPIKey**_](#services--googleapikey)
 >>Google API key to enable geo location.
@@ -257,12 +318,16 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"AIzaSyBT6w4TvRdWFhFk35tc"` | Services/Service End Points | Yes | - |
 
+[:arrow_up: back to Services](#services-json-tree)
+
 >### [services:_**search**_](#services--search)
 >>Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *object* ||| Services/Geo Search | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:search:_**disabledSearches**_](#services--search--disabledSearches)
 >>Enable specific types of searches including: National Topographic System, Postal Code/Foward Sorting Area or Latitude/Longitude (e.g. 58.12;-100.67).
@@ -271,6 +336,8 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *array* | `[]` | `["NTS","LAT/LNG"]` | Services/Geo Search | - | - |
 
+[:arrow_up: back to Services](#services-json-tree)
+
 >### [services:search:_**serviceUrls**_](#services--search--serviceurls)
 >>Service endpoint urls.
 
@@ -278,35 +345,45 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *object* ||| Services/Geo Search | Yes | - |
 
->### services:serviceUrls:_**geoLocation**_
+[:arrow_up: back to Services](#services-json-tree)
+
+>### [services:search:serviceUrls:_**geoLocation**_](#services--search--serviceurls)
 >>Endpoint url for geoLocation service.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"https://.../en/locate?q="` | Services/Geo Search | Yes | - |
 
->### services:serviceUrls:_**geoNames**_
+[:arrow_up: back to Services](#services-json-tree)
+
+>### [services:search:serviceUrls:_**geoNames**_](#services--search--serviceurls)
 >>Endpoint url for geoNames service.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"https://.../en/geonames.json"` | Services/Geo Search | Yes | - |
 
->### services:serviceUrls:_**geoSuggest**_
+[:arrow_up: back to Services](#services-json-tree)
+
+>### [services:search:serviceUrls:_**geoSuggest**_](#services--search--serviceurls)
 >>Endpoint url for geoSuggest service.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"https://.../en/suggest?q="` | Services/Geo Search | Yes | - |
 
->### services:serviceUrls:_**provinces**_
+[:arrow_up: back to Services](#services-json-tree)
+
+>### [services:search:serviceUrls:_**provinces**_](#services--search--serviceurls)
 >>Endpoint url for provinces service
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"https://.../en/codes/province.json"` | Services/Geo Search | Yes | - |
 
->### services:serviceUrls:_**types**_
+[:arrow_up: back to Services](#services-json-tree)
+
+>### [services:search:serviceUrls:_**types**_](#services--search--serviceurls)
 >>Endpoint url for types service.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -320,6 +397,8 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- |
 | *object* | Services/Export Map | - | - |
 
+[:arrow_up: back to Services](#services-json-tree)
+
 >### [services:export:_**title**_](#services--export--title)
 >>Export title's properties.
 
@@ -329,9 +408,11 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **title : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **title : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **title : value** | *string* | Value to appear by default | `""` | `"My map title"` | Services/Export Map | - | - |
+| [**title : isSelectable**](#services--export--title) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**title : isSelected**](#services--export--title) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**title : value**](#services--export--title) | *string* | Value to appear by default | `""` | `"My map title"` | Services/Export Map | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:export:_**map**_](#services--export--map)
 >>Map component.
@@ -342,20 +423,24 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **map : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
-| **map : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
+| [**map : isSelectable**](#services--export--map) | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
+| [**map : isSelected**](#services--export--map) | *boolean* |  | `true` | `true` | Services/Export Map | Yes | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:export:_**mapElements**_](#services--export--mapelements)
 >>North arrow and scalebar component.
 
 | Type | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- |
-| *object* |  ||| Services/Export Map | - | - |
+| *object* |  | Services/Export Map | - | - |
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **mapElements : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **mapElements : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**mapElements : isSelectable**](#services--export--mapelements) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**mapElements : isSelected**](#services--export--mapelements) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:export:_**legend**_](#services--export--legend)
 >>Legend component.
@@ -366,8 +451,10 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **legend : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **legend : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**legend : isSelectable**](#services--export--legend) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**legend : isSelected**](#services--export--legend) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:export:_**footnote**_](#services--export--footnote)
 >>Foot notice to add to exported map.
@@ -378,9 +465,11 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **footnote : isSelectable** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **footnote : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **footnote : value** | *string* | Footnote value to appear by default | `""` | `"This is a foot notice"` | Services/Export Map | - | - |
+| [**footnote : isSelectable**](#services--export--footnote) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**footnote : isSelected**](#services--export--footnote) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**footnote : value**](#services--export--footnote) | *string* | Footnote value to appear by default | `""` | `"This is a foot notice"` | Services/Export Map | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
 
 >### [services:export:_**timestamp**_](#services--export--timestamp)
 >>Timestamp component.
@@ -391,10 +480,10 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| **timestamp : isSelectable**| *boolean* |  | `true` | `true` | Services/Export Map | - | - |
-| **timestamp : isSelected** | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**timestamp : isSelectable**](#services--export--timestamp)| *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**timestamp : isSelected**](#services--export--timestamp) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 
-[back to Services top](#services)
+[:arrow_up: back to Services](#services-json-tree)
 
 ## **Version**
 
@@ -685,7 +774,7 @@ Accessing the export settings can be done through the settings button ![Settings
       "title": {
         "isSelectable": true,
         "isSelected": true,
-        "value": "Title"
+        "value": "Export custom title"
       },
       ...
     }
@@ -749,7 +838,8 @@ Accessing the export settings can be done through the settings button ![Settings
       ...,
       "footnote": {
         "isSelectable": true,
-        "isSelected": true
+        "isSelected": true,
+        "value": "This a footnote from the configuration file."
       },
       ...
     }
