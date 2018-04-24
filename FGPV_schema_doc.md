@@ -73,7 +73,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**fullscreen**_](#ui--fullscreen)
+>### [ui:_**`fullscreen`**_](#ui--fullscreen)
 >>Indicates viewer takes up entire viewport.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -82,7 +82,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**logoUrl**_](#ui--logourl)
+>### [ui:_**`logoUrl`**_](#ui--logourl)
 >>An optional image to be used in the place of the default viewer logo.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -91,7 +91,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**title**_](#ui--title)
+>### [ui:_**`title`**_](#ui--title)
 >>An optional title to be used in the place of the default viewer title.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -100,7 +100,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**restrictNavigation**_](#ui--restrictnavigation)
+>### [ui:_**`restrictNavigation`**_](#ui--restrictnavigation)
 >>Will restrict the user from panning beyond the maximum extent.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -109,7 +109,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**failureFeedback**_](#ui--failurefeedback)
+>### [ui:_**`failureFeedback`**_](#ui--failurefeedback)
 >>Failure information.
 
 | Type | Author section | Advance | Required |
@@ -118,7 +118,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:failureFeedback:_**failureMessage**_](#ui--failurefeedback)
+>### [ui:failureFeedback:_**`failureMessage`**_](#ui--failurefeedback)
 >>An optional message to be used in place of the failure message.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -127,7 +127,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:failureFeedback:_**failureImageUrl**_](#ui--failurefeedback)
+>### [ui:failureFeedback:_**`failureImageUrl`**_](#ui--failurefeedback)
 >>An optional image to be used in place of the failure Image.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -136,7 +136,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**appBar**_](#ui--appbar)
+>### [ui:_**`appBar`**_](#ui--appbar)
 >>Provides configuration to the main app toolbar. If not supplied, the default appbar controls are displayed. To completely hide the toolbar, provide the following: { sideMenu: false, geoSearch: false, layers: false }.
 
 | Type | Author section | Advance | Required |
@@ -145,7 +145,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:appBar:_**sideMenu**_](#ui--appbar)
+>### [ui:appBar:_**`sideMenu`**_](#ui--appbar)
 >>Shows the side menu button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -154,7 +154,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:appBar:_**geoSearch**_](#ui--appbar)
+>### [ui:appBar:_**`geoSearch`**_](#ui--appbar)
 >>Shows the geosearch button in the main app toolbar. The button will be hidden if geosearch component is disabled or no search service URLs are provided.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -163,7 +163,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:appBar:_**basemap**_](#ui--appbar)
+>### [ui:appBar:_**`basemap`**_](#ui--appbar)
 >>Shows the basemap selector button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -172,7 +172,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:appBar:_**layers**_](#ui--appbar)
+>### [ui:appBar:_**`layers`**_](#ui--appbar)
 >> Shows the layers button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -181,7 +181,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**navBar**_](#ui--navbar)
+>### [ui:_**`navBar`**_](#ui--navbar)
 >>Provides configuration to the nav bar. If not supplied the default nav bar buttons are shown.
 
 | Type | Author section | Advance | Required |
@@ -190,8 +190,8 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:navBar:_**extra**_](#ui--navbar)
->>Set visible navigation bar buttons. Possible values: _**"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"**_
+>### [ui:navBar:_**`extra`**_](#ui--navbar)
+>>Set visible navigation bar buttons. Possible values: _**`"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"`**_
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
@@ -199,7 +199,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**sideMenu**_](#ui--sidemenu)
+>### [ui:_**`sideMenu`**_](#ui--sidemenu)
 >>Specifies which options are available in the left side menu.
 
 | Type | Author section | Advance | Required |
@@ -208,7 +208,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:sideMenu:_**logo**_](#ui--sidemenu)
+>### [ui:sideMenu:_**`logo`**_](#ui--sidemenu)
 >>Indicates if the logo should be shown in the left side menu.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -217,8 +217,8 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:sideMenu:_**items**_](#ui--sidemenu)
->>Side Menu set of buttons. Divide the menu using array symbols _**[]**_.  Possible values are _**"layers", "basemap", "geoSearch", "about", "fullscreen", "export", "share", "touch", "help", "language", "plugins"**_
+>### [ui:sideMenu:_**`items`**_](#ui--sidemenu)
+>>Side Menu set of buttons. Divide the menu using array symbols _**`[]`**_.  Possible values are _**`"layers", "basemap", "geoSearch", "about", "fullscreen", "export", "share", "touch", "help", "language", "plugins"`**_
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
@@ -226,7 +226,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**about**_](#ui--about)
+>### [ui:_**`about`**_](#ui--about)
 >>Specifies the location/content of the about section.
 
 | Type | Author section | Advance | Required |
@@ -235,7 +235,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:about:_**content**_](#ui--about)
+>### [ui:about:_**`content`**_](#ui--about)
 >>The content of the about section.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -244,7 +244,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:about:_**folderName**_](#ui--about)
+>### [ui:about:_**`folderName`**_](#ui--about)
 >>Help folder name which contains the about file(s) and image(s). The viewer will look inside a folder named **about** for the specified folder name (e.g. /about/`aboutisHere`). Afterward, it'll check for a markdown file named `en-CA.md` if you are in the English flavor of the viewer and `fr-CA.md` for the French. Images need to reside inside the specified folder.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -253,7 +253,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**help**_](#ui--help)
+>### [ui:_**`help`**_](#ui--help)
 >> Specifies details for the Help section.
 
 | Type | Author section | Advance | Required |
@@ -262,7 +262,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:help:_**folderName**_](#ui--help)
+>### [ui:help:_**`folderName`**_](#ui--help)
 >>Help folder name which contains the help description and image(s). The viewer will look inside a folder named **help** for the specified folder name (e.g. /help/`helpIsHere`). Afterward, it'll check for a markdown file named `en-CA.md` if you are in the English flavor of the viewer and `fr-CA.md` for the French. Images need to reside inside the specified folder.
 **NOTE** The viewer has already a default help. Consequently, you will use this parameter only if you want a custom help.
 
@@ -272,7 +272,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**legend**_](#ui--legend)
+>### [ui:_**`legend`**_](#ui--legend)
 >>Specifies options for the legend like reordering, importing, etc.
 
 | Type | Author section | Advance | Required |
@@ -281,7 +281,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:legend:_**reorderable**_](#ui--legend)
+>### [ui:legend:_**`reorderable`**_](#ui--legend)
 >>Specifies if the items in the legend can be reordered; structured legend ignores this property.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -290,7 +290,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:legend:_**allowImport**_](#ui--legend)
+>### [ui:legend:_**`allowImport`**_](#ui--legend)
 >>Specifies if the user-added layers are allowed.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -299,7 +299,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:legend:_**isOpen**_](#ui--legend)
+>### [ui:legend:_**`isOpen`**_](#ui--legend)
 >>Specifies whether the legend is opened by default on initial loading of the map for small, medium, and large viewports. ||| UI/General.
 
 | Type | Author section | Advance | Required |
@@ -308,7 +308,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:legend:isOpen:_**large**_](#ui--legend)
+>### [ui:legend:isOpen:_**`large`**_](#ui--legend)
 >>Whether the legend is opened by default on initial loading of the map for large viewports.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -317,7 +317,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:legend:isOpen:_**medium**_](#ui--legend)
+>### [ui:legend:isOpen:_**`medium`**_](#ui--legend)
 >>Whether the legend is opened by default on initial loading of the map for medium viewports.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -326,7 +326,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:legend:isOpen:_**small**_](#ui--legend)
+>### [ui:legend:isOpen:_**`small`**_](#ui--legend)
 >>Whether the legend is opened by default on initial loading of the map for small viewports.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -335,7 +335,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:_**tableIsOpen**_](#ui--tableisopen)
+>### [ui:_**`tableIsOpen`**_](#ui--tableisopen)
 >>A set of service endpoints used by the viewer.
 
 | Type | Author section | Advance | Required |
@@ -350,7 +350,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:tableIsOpen:_**large**_](#ui--tableisopen)
+>### [ui:tableIsOpen:_**`large`**_](#ui--tableisopen)
 >>Whether the table panel is opened by default on initial loading of the map for large viewports.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -359,7 +359,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:tableIsOpen:_**medium**_](#ui--tableisopen)
+>### [ui:tableIsOpen:_**`medium`**_](#ui--tableisopen)
 >>Whether the table panel is opened by default on initial loading of the map for medium viewports.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -368,7 +368,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [ui:tableIsOpen:_**small**_](#ui--tableisopen)
+>### [ui:tableIsOpen:_**`small`**_](#ui--tableisopen)
 >>Whether the table panel is opened by default on initial loading of the map for small viewports.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -439,7 +439,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:_**proxyUrl**_](#services--proxyurl)
+>### [services:_**`proxyUrl`**_](#services--proxyurl)
 >>An optional proxy to be used for dealing with same-origin issues. URL must either be a relative path on the same server or an absolute path on a server which sets CORS headers.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -448,7 +448,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:_**exportMapUrl**_](#services--exportmapurl)
+>### [services:_**`exportMapUrl`**_](#services--exportmapurl)
 >>An ESRI service endpoint for generating map images.  Should point directly to an endpoint that can be consumed by ESRI PrintTask. NOTE: The PrintTask service has to be asynchronous.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -457,7 +457,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:_**geometryUrl**_](#services--geometryurl)
+>### [services:_**`geometryUrl`**_](#services--geometryurl)
 >>A URL to an ESRI ArcGIS geometry service REST endpoint.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -466,7 +466,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:_**googleAPIKey**_](#services--googleapikey)
+>### [services:_**`googleAPIKey`**_](#services--googleapikey)
 >>Google API key to enable geo location.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -475,7 +475,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:_**search**_](#services--search)
+>### [services:_**`search`**_](#services--search)
 >>Search properties including ability to disable certain types of searches (NTS, FSA, and/or LAT/LNG) and to set service endpoint urls.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -484,7 +484,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:_**disabledSearches**_](#services--search--disabledSearches)
+>### [services:search:_**`disabledSearches`**_](#services--search--disabledSearches)
 >>Enable specific types of searches including: National Topographic System, Postal Code/Foward Sorting Area or Latitude/Longitude (e.g. 58.12;-100.67).
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -493,7 +493,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:_**serviceUrls**_](#services--search--serviceurls)
+>### [services:search:_**`serviceUrls`**_](#services--search--serviceurls)
 >>Service endpoint urls.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -502,7 +502,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:serviceUrls:_**geoLocation**_](#services--search--serviceurls)
+>### [services:search:serviceUrls:_**`geoLocation`**_](#services--search--serviceurls)
 >>Endpoint url for geoLocation service.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -511,7 +511,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:serviceUrls:_**geoNames**_](#services--search--serviceurls)
+>### [services:search:serviceUrls:_**`geoNames`**_](#services--search--serviceurls)
 >>Endpoint url for geoNames service.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -520,7 +520,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:serviceUrls:_**geoSuggest**_](#services--search--serviceurls)
+>### [services:search:serviceUrls:_**`geoSuggest`**_](#services--search--serviceurls)
 >>Endpoint url for geoSuggest service.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -529,7 +529,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:serviceUrls:_**provinces**_](#services--search--serviceurls)
+>### [services:search:serviceUrls:_**`provinces`**_](#services--search--serviceurls)
 >>Endpoint url for provinces service
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -538,14 +538,14 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:search:serviceUrls:_**types**_](#services--search--serviceurls)
+>### [services:search:serviceUrls:_**`types`**_](#services--search--serviceurls)
 >>Endpoint url for types service.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"https://.../en/codes/concise.json"` | Services/Geo Search | Yes | - |
 
->### [services:_**export**_](#services--export)
+>### [services:_**`export`**_](#services--export)
 >>Export properties.
 
 | Type | Author section | Advance | Required |
@@ -554,7 +554,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:export:_**title**_](#services--export--title)
+>### [services:export:_**`title`**_](#services--export--title)
 >>Export title's properties.
 
 | Type | Author section | Advance | Required |
@@ -569,7 +569,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:export:_**map**_](#services--export--map)
+>### [services:export:_**`map`**_](#services--export--map)
 >>Map component.
 
 | Type | Author section | Advance | Required |
@@ -583,7 +583,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:export:_**mapElements**_](#services--export--mapelements)
+>### [services:export:_**`mapElements`**_](#services--export--mapelements)
 >>North arrow and scalebar component.
 
 | Type | Author section | Advance | Required |
@@ -597,7 +597,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:export:_**legend**_](#services--export--legend)
+>### [services:export:_**`legend`**_](#services--export--legend)
 >>Legend component.
 
 | Type | Author section | Advance | Required |
@@ -611,7 +611,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:export:_**footnote**_](#services--export--footnote)
+>### [services:export:_**`footnote`**_](#services--export--footnote)
 >>Foot notice to add to exported map.
 
 | Type | Author section | Advance | Required |
@@ -626,7 +626,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
->### [services:export:_**timestamp**_](#services--export--timestamp)
+>### [services:export:_**`timestamp`**_](#services--export--timestamp)
 >>Timestamp component.
 
 | Type | Author section | Advance | Required |
