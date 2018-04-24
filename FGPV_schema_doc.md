@@ -379,7 +379,7 @@ A set of service endpoints used by the viewer.
 
 &emsp; [**"services"**](#services): **{**<br/>
 &emsp;&emsp;&emsp; ["proxyUrl"](#servicesproxyurl): ...,<br/>
-&emsp;&emsp;&emsp; ["exportMapUrl"](#servicesexportuapurl): ...,<br/>
+&emsp;&emsp;&emsp; ["exportMapUrl"](#servicesexportmapurl): ...,<br/>
 &emsp;&emsp;&emsp; ["geometryUrl"](#servicesgeometryurl): ...,<br/>
 &emsp;&emsp;&emsp; ["googleAPIKey"](#servicesgoogleapikey): ...,<br/>
 &emsp;&emsp;&emsp; [**"search"**](#servicessearch): {<br/>
