@@ -14,54 +14,55 @@ The schema.json file can be found [here](https://github.com/fgpv-vpgf/fgpv-vpgf/
 
 User Interface configuration
 
-```js
-"ui": {
-    "fullscreen": ...,
-    "logoUrl": ...,
-    "title": ...,
-    "restrictNavigation": ...,
-    "failureFeedback": {
-        "failureMessage": ...,
-        "failureImageUrl": ...
-    },
-    "appBar": {
-        "sideMenu": ...,
-        "geoSearch": ...,
-        "basemap": ...,
-        "layers": ...
-    },
-    "navBar": {
-        "extra": ...
-    },
-    "sideMenu": {
-        "logo": ...,
-        "items": [   ]
-    },
-    "about": {
-            "content": ...,
-        OR
-            "folderName": ...
-    },
-    "help": {
-        "folderName": ...,
-    },
-    "legend": {
-        "reorderable": ...,
-        "allowImport": ...,
-        "isOpen": {
-                "large": ...,
-                "medium": ...,
-                "small": ...
-        }
-    },
-    "tableIsOpen": {
-        "id": ...,
-        "large": ...,
-        "medium": ...,
-        "small": ...
-    }
-}
-```
+>### **UI JSON tree**
+
+&emsp; [**"ui"**](#ui): **{**<br/>
+&emsp;&emsp;&emsp; ["fullscreen"](#uifullscreen): ...,<br/>
+&emsp;&emsp;&emsp; ["logoUrl"](#uilogourl): ...,<br/>
+&emsp;&emsp;&emsp; ["title"](#uititle): ...,<br/>
+&emsp;&emsp;&emsp; ["restrictNavigation"](#uirestrictnavigation): ...,<br/>
+&emsp;&emsp;&emsp; [**"failureFeedback"**](#uifailurefeedback): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["failureMessage"](#uifailurefeedbackfailuremessage): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["failureImageUrl"](#uifailurefeedbackfailureimageurl): ...<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"appBar"**](#uiappbar): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["sideMenu"](#uiappbarsidemenu): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["geoSearch"](#uiappbargeosearch): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["basemap"](#uiappbarbasemap): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["layers"](#uiappbarlayers): ...<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"navBar"**](#uinavbar): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["extra"](#uinavbarextra): ...<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"sideMenu"**](#uisidemenu): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["logo"](#uisidemenulogo): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["items"](#uisidemenuitems): [   ]<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"about"**](#uiabout): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["content"](#uiaboutcontent): ...,<br/>
+&emsp;&emsp;&emsp;     OR<br/>
+&emsp;&emsp;&emsp;&emsp; ["folderName"](#uiaboutfoldername): ...<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"help"**](#uihelp): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["folderName"](#uifoldername): ...,<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"legend"**](#uilegend): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["reorderable"](#uilegendreorderable): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["allowImport"](#uilegendallowimport): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["isOpen"](#uilegendisopen): {<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp; ["large"](#uilegendisopenlarge): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp; ["medium"](#uilegendisopenmedium): ...,<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp; ["small"](#uilegendisopensmall): ...<br/>
+&emsp;&emsp;&emsp;&emsp; }<br/>
+&emsp;&emsp;&emsp; },<br/>
+&emsp;&emsp;&emsp; [**"tableIsOpen"**](#uitableisopen): {<br/>
+&emsp;&emsp;&emsp;&emsp; ["id"](#uitableisopenid): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["large"](#uitableisopenlarge): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["medium"](#uitableisopenmedium): ...,<br/>
+&emsp;&emsp;&emsp;&emsp; ["small"](#uitableisopensmall): ...<br/>
+&emsp;&emsp;&emsp; }<br/>
+&emsp; **}**
+
 
 >## **ui**
 >>User Interface configuration.
@@ -70,6 +71,8 @@ User Interface configuration
 | ------- | ------- | ------- | ------- |
 | *object* | UI | - | - |
 
+[:arrow_up: back to UI](#ui-json-tree)
+
 >### [ui:_**fullscreen**_](#ui--fullscreen)
 >>Indicates viewer takes up entire viewport.
 
@@ -77,12 +80,16 @@ User Interface configuration
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *boolean* | `false` | `false` | UI/General | - | - |
 
+[:arrow_up: back to UI](#ui-json-tree)
+
 >### [ui:_**logoUrl**_](#ui--logourl)
 >>An optional image to be used in the place of the default viewer logo.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| *string* | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | ✔️  | - |
+| *string* | - | `"data:image/png;base64,image encoded"` | UI/Side Menu | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
 
 >### [ui:_**title**_](#ui--title)
 >>An optional title to be used in the place of the default viewer title.
@@ -91,6 +98,8 @@ User Interface configuration
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | - | `My custom title` | UI/Side Menu | - | - |
 
+[:arrow_up: back to UI](#ui-json-tree)
+
 >### [ui:_**restrictNavigation**_](#ui--restrictnavigation)
 >>Will restrict the user from panning beyond the maximum extent.
 
@@ -98,7 +107,7 @@ User Interface configuration
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *boolean* | `false` | `false` | UI/Navigation | - | - |
 
-***
+[:arrow_up: back to UI](#ui-json-tree)
 
 >### [ui:_**failureFeedback**_](#ui--failurefeedback)
 >>Failure information.
@@ -107,19 +116,25 @@ User Interface configuration
 | ------- | ------- | ------- | ------- |
 | *object* | UI/General | Yes | - |
 
->ui:failureFeedback:_**failureMessage**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:failureFeedback:_**failureMessage**_](#ui--failurefeedback)
 >>An optional message to be used in place of the failure message.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | - |`"That's a fail :-("`| UI/General | Yes | - |
 
->ui:failureFeedback:_**failureImageUrl**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:failureFeedback:_**failureImageUrl**_](#ui--failurefeedback)
 >>An optional image to be used in place of the failure Image.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | - | `"https://path2Image/MyFailureImage.gif"` | UI/General | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
 
 >### [ui:_**appBar**_](#ui--appbar)
 >>Provides configuration to the main app toolbar. If not supplied, the default appbar controls are displayed. To completely hide the toolbar, provide the following: { sideMenu: false, geoSearch: false, layers: false }.
@@ -128,33 +143,43 @@ User Interface configuration
 | ------- | ------- | ------- | ------- |
 | *object* | UI/Application Bar | - | - |
 
->appBar:_**sideMenu**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:appBar:_**sideMenu**_](#ui--appbar)
 >>Shows the side menu button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *boolean* | `true` | `true` | UI/Application Bar | - | - |
 
->appBar:_**geoSearch**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:appBar:_**geoSearch**_](#ui--appbar)
 >>Shows the geosearch button in the main app toolbar. The button will be hidden if geosearch component is disabled or no search service URLs are provided.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *boolean* | `true` | `true` | UI/Application Bar | - | - |
 
->appBar:_**basemap**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:appBar:_**basemap**_](#ui--appbar)
 >>Shows the basemap selector button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *boolean*  | `true` | `true` | UI/Application Bar | - | - |
 
->appBar:_**layers**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:appBar:_**layers**_](#ui--appbar)
 >> Shows the layers button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *boolean* | `true` | `true` | UI/Application Bar | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
 
 >### [ui:_**navBar**_](#ui--navbar)
 >>Provides configuration to the nav bar. If not supplied the default nav bar buttons are shown.
@@ -163,14 +188,150 @@ User Interface configuration
 | ------- | ------- | ------- | ------- |
 | *object* | UI/Navigation | - | - |
 
->navBar:_**extra**_
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:navBar:_**extra**_](#ui--navbar)
 >>Set visible navigation bar buttons. Possible values: _**"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"**_
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *array* | `["fullscreen", "geoLocator", "home", "help"]` | `["home", "help", "fullscreen", "geoSearch", "sideMenu", "layers"]` | UI/Navigation | - | - |
 
-[back to UI top](#UI)
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:_**sideMenu**_](#ui--sidemenu)
+>>Specifies which options are available in the left side menu.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/Side Menu | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:sideMenu:_**logo**_](#ui--sidemenu)
+>>Indicates if the logo should be shown in the left side menu.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `true` | `true` | UI/Side Menu | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:sideMenu:_**items**_](#ui--sidemenu)
+>>Side Menu set of buttons. Divide the menu using array symbols _**[]**_.  Possible values are _**"layers", "basemap", "geoSearch", "about", "fullscreen", "export", "share", "touch", "help", "language", "plugins"**_
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *array* | `[["layers", "basemap"], ["fullscreen", "export", "share", "touch", "help", "about"], ["language"], ["plugins"]]` |`[["layers", "basemap"], ["fullscreen", "export", "about"], ["language"]]`| UI/Side Menu | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:_**about**_](#ui--about)
+>>Specifies the location/content of the about section.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/Side Menu | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:about:_**content**_](#ui--about)
+>>The content of the about section.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - | `"This is about about"` | UI/Side Menu | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:about:_**folderName**_](#ui--about)
+>>Help folder name which contains the about file(s) and image(s). The viewer will look inside a folder named **about** for the specified folder name (e.g. /about/`aboutisHere`). Afterward, it'll check for a markdown file named `en-CA.md` if you are in the English flavor of the viewer and `fr-CA.md` for the French. Images need to reside inside the specified folder.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - | `aboutIsHere` | UI/Side Menu | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:_**help**_](#ui--help)
+>> Specifies details for the Help section.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/Side Menu | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:help:_**folderName**_](#ui--help)
+>>Help folder name which contains the help description and image(s). The viewer will look inside a folder named **help** for the specified folder name (e.g. /help/`helpIsHere`). Afterward, it'll check for a markdown file named `en-CA.md` if you are in the English flavor of the viewer and `fr-CA.md` for the French. Images need to reside inside the specified folder.
+**NOTE** The viewer has already a default help. Consequently, you will use this parameter only if you want a custom help.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | - | `HelpIsHere` | UI/Side Menu | Yes | Yes |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:_**legend**_](#ui--legend)
+>>Specifies options for the legend like reordering, importing, etc.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| **legend : reorderable** | *boolean* | Specifies if the items in the legend can be reordered; structured legend ignores this property. | `true` | `true` | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| **legend : allowImport** | *boolean* | Specifies if the user-added layers are allowed. | `true` | `true` | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:legend:_**isOpen**_](#ui--legend)
+>>Specifies whether the legend is opened by default on initial loading of the map for small, medium, and large viewports. ||| UI/General.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| **isOpen : large** | *boolean* | Whether the legend is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | - | - |
+| **isOpen : medium** | *boolean* | Whether the legend is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | - | - |
+| **isOpen : small** | *boolean* | Whether the legend is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [_ui : **tableIsOpen**_](#ui--tableisopen)
+>>A set of service endpoints used by the viewer.
+
+| Type | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- |
+| *object* | UI/General | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| **tableIsOpen : id** | *string* | The id of the layer for referencing within the viewer. | - | `"mylayerID"` | UI/General | Yes | Yes |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| **tableIsOpen : large** | *boolean* | Whether the table panel is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | Yes | - |
+| **tableIsOpen : medium** | *boolean* | Whether the table panel is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | Yes | - |
+| **tableIsOpen : small** | *boolean* | Whether the table panel is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
 
 # **Services**
 
@@ -547,8 +708,9 @@ The application bar could be found at the top left corner of the viewer.
 ```
 
 Putting false to an element will hide it.
+Also, **basemap** button will appear only after **layers** button has been pushed.
 
-![appBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-appBar.PNG)
+![appBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-appBar.png)
 
 [back to appBar](#uiappbar)
 
@@ -566,9 +728,97 @@ The application bar could be found at the bottom right corner of the viewer.
     }
 ```
 
-![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-navBar.PNG)
+![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-navBar.png)
 
 [back to navBar](#uinavbar)
+
+>## **ui : sideMenu**
+
+The sidemenu can be accessed through ![sideMenu](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-sidemenu-button.png) button.
+
+This code snippet will generate a sidemenu containing four categories with a title and a logo at the top. A custom logo can be defined [here](#uilogourl) and a custom title [here](#uititle).
+
+```js
+    "ui"{
+        ...,
+        "sideMenu": {
+            "logo": true,
+            "items": [["layers", "basemap"], ["fullscreen", "export", "share", "touch", "help"], ["language"], ["plugins"]]
+        },
+        ...
+    }
+```
+
+![sideMenu](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-sidemenu-config.png)
+
+[back to sideMenu](#uisidemenu)
+
+>## **ui : about**
+
+The about section can be accessed in the [sidemenu](#uisidemenu).
+**NOTE** You can't put both content and folderName they are mutually exclusive.
+
+```js
+    "ui"{
+        ...,
+        "about": {
+            "content": "This is about the about section"
+            OR
+            "folderName": "indexOne"
+        },
+        ...
+    }
+```
+
+Here's an example with [content](#uiaboutcontent).
+ui-about-content.gif
+
+![about content](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-about-content.gif)
+
+Here's an example with a [folderName](#uiaboutfoldername).
+The folder is structured like this:
+
+```js
+about\
+    indexOne\
+        images\
+            canada.png
+        en-CA.md
+        fr-CA.md
+```
+
+![about folderName](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-about-foldername.gif)
+
+[back to about](#uiabout)
+
+>## **ui : help**
+
+The help section can be accessed in the [sidemenu](#uisidemenu) or in the [navigation bar](#uinavbar).
+
+```js
+    "ui"{
+        ...,
+        "help": {
+            "folderName": "myHelp"
+        },
+        ...
+    }
+```
+
+Here's the corresponding files and folders structure:
+
+```js
+help\
+    myHelp\
+        images\
+            image1.png
+            image2.png
+            ...
+        en-CA.md
+        fr-CA.md
+```
+
+[back to help](#uihelp)
 
 >## **services : proxyUrl**
 
@@ -588,7 +838,6 @@ You can find more information about **proxy services** [here](https://developers
 
 You can find more information about **exporting map to image services** [here](https://developers.arcgis.com/rest/services-reference/export-web-map-task.htm).
 
-
 ```js
     "services"{
         ...,
@@ -599,7 +848,7 @@ You can find more information about **exporting map to image services** [here](h
 
 This service is used when you push the **DOWNLOAD** button of the [export](#services--export) dialog window.
 
-![download](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-download.PNG)
+![download](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-download.png)
 
 [back to exportMapUrl](#servicesexportmapurl)
 
@@ -616,7 +865,6 @@ You can find more information about the **geometry services** [here](https://dev
 ```
 
 [back to geometryUrl](#servicesgeometryurl)
-
 
 >## **services : googleAPIKey**
 
@@ -648,7 +896,7 @@ You can find more information about the **google API Key service** [here](https:
 
 Searches can be done through the search bar.
 
-![search](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-search.PNG)
+![search](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-search.png)
 
 [back to search](#servicessearch)
 
@@ -688,7 +936,6 @@ Default search services are provided by Natural Resources Canada and cover Canad
 
 [back to serviceUrls](#servicessearchserviceurls)
 
-
 >## **services : export**
 
 ```js
@@ -710,9 +957,9 @@ Accessing export dialog window
 
 ![Access](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-access.gif)
 
-Accessing the export settings can be done through the settings button ![Settings-buttons](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings-button.PNG). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
+Accessing the export settings can be done through the settings button ![Settings-buttons](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings-button.png). Each element of the settings panel can be selected or not by setting the attribute **"isSelected"** and show or hide in the panel with the use of **"isSelectable"**.
 
-![Settings](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings.PNG)
+![Settings](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings.png)
 
 [back to export](#servicesexport)
 
@@ -729,7 +976,8 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-title.PNG)
+
+![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-title.png)
 
 [back to title](#servicesexporttitle)
 
@@ -745,7 +993,8 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![map](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-map.PNG)
+
+![map](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-map.png)
 
 [back to map](#servicesexportmap)
 
@@ -761,7 +1010,8 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![mapElements](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-mapElements.PNG)
+
+![mapElements](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-mapElements.png)
 
 [back to mapElements](#servicesexportmapelements)
 
@@ -777,7 +1027,8 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![legend](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-legend.PNG)
+
+![legend](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-legend.png)
 
 [back to legend](#servicesexportlegend)
 
@@ -794,7 +1045,8 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![footnote](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-footnote.PNG)
+
+![footnote](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-footnote.png)
 
 [back to footnote](#servicesexportfootnote)
 
@@ -810,6 +1062,7 @@ Accessing the export settings can be done through the settings button ![Settings
       ...
     }
 ```
-![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-timestamp.PNG)
+
+![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-timestamp.png)
 
 [back to timestamp](#servicesexporttimestamp)
