@@ -281,15 +281,21 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
+>### [ui:legend:_**reorderable**_](#ui--legend)
+>>Specifies if the items in the legend can be reordered; structured legend ignores this property.
+
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| **legend : reorderable** | *boolean* | Specifies if the items in the legend can be reordered; structured legend ignores this property. | `true` | `true` | UI/General | - | - |
+| *boolean* |  | `true` | `true` | UI/General | - | - |
 
 [:arrow_up: back to UI](#ui-json-tree)
 
+>### [ui:legend:_**allowImport**_](#ui--legend)
+>>Specifies if the user-added layers are allowed.
+
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| **legend : allowImport** | *boolean* | Specifies if the user-added layers are allowed. | `true` | `true` | UI/General | - | - |
+| *boolean* | `true` | `true` | UI/General | - | - |
 
 [:arrow_up: back to UI](#ui-json-tree)
 
