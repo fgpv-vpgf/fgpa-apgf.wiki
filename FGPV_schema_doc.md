@@ -890,7 +890,7 @@ help\
     }
 ```
 
-[back to tableIsOpen](#uitableisOpen)
+[back to tableIsOpen](#uitableisopen)
 
 >## **services : proxyUrl**
 
