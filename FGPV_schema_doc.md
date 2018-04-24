@@ -8,7 +8,7 @@ The schema.json file can be found [here](https://github.com/fgpv-vpgf/fgpv-vpgf/
 4. [Version](#version)
 5. [Language](#language)
 
-- [Appendix](#appendix)
+- [Annex](#annex)
 
 # **UI**
 
@@ -617,7 +617,7 @@ ISO 639-1 code | Language | Default
 "language": "en"
 ```
 
-## **Appendix**
+## **Annex**
 
 >## **ui : fullscreen**
 
