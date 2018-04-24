@@ -302,15 +302,34 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
+>### [ui:legend:isOpen:_**large**_](#ui--legend)
+>>Whether the legend is opened by default on initial loading of the map for large viewports.
+
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| **isOpen : large** | *boolean* | Whether the legend is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | - | - |
-| **isOpen : medium** | *boolean* | Whether the legend is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | - | - |
-| **isOpen : small** | *boolean* | Whether the legend is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | - | - |
+| *boolean* | `false` | `false` | UI/General | - | - |
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->### [_ui : **tableIsOpen**_](#ui--tableisopen)
+>### [ui:legend:isOpen:_**medium**_](#ui--legend)
+>>Whether the legend is opened by default on initial loading of the map for medium viewports.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| **isOpen : medium** | *boolean* | `false` | `false` | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:legend:isOpen:_**small**_](#ui--legend)
+>>Whether the legend is opened by default on initial loading of the map for small viewports.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* |  | `false` | `false` | UI/General | - | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:_**tableIsOpen**_](#ui--tableisopen)
 >>A set of service endpoints used by the viewer.
 
 | Type | Author section | Advance | Required |
@@ -325,11 +344,30 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
+>### [ui:tableIsOpen:_**large**_](#ui--tableisopen)
+>>Whether the table panel is opened by default on initial loading of the map for large viewports.
+
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| **tableIsOpen : large** | *boolean* | Whether the table panel is opened by default on initial loading of the map for large viewports. | `false` | `false` | UI/General | Yes | - |
-| **tableIsOpen : medium** | *boolean* | Whether the table panel is opened by default on initial loading of the map for medium viewports. | `false` | `false` | UI/General | Yes | - |
-| **tableIsOpen : small** | *boolean* | Whether the table panel is opened by default on initial loading of the map for small viewports. | `false` | `false` | UI/General | Yes | - |
+| *boolean* | `false` | `false` | UI/General | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:tableIsOpen:_**medium**_](#ui--tableisopen)
+>>Whether the table panel is opened by default on initial loading of the map for medium viewports.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `false` | `false` | UI/General | Yes | - |
+
+[:arrow_up: back to UI](#ui-json-tree)
+
+>### [ui:tableIsOpen:_**small**_](#ui--tableisopen)
+>>Whether the table panel is opened by default on initial loading of the map for small viewports.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `false` | `false` | UI/General | Yes | - |
 
 [:arrow_up: back to UI](#ui-json-tree)
 
@@ -819,6 +857,40 @@ help\
 ```
 
 [back to help](#uihelp)
+
+>## **ui : legend**
+
+```js
+    "ui"{
+        ...,
+        "legend": {
+            "isOpen": {
+                "large": true,
+                "medium": true,
+                "small": false
+        },
+        ...
+    }
+```
+
+[back to legend](#uilegend)
+
+>## **ui : tableIsOpen**
+
+```js
+    "ui"{
+        ...,
+        "tableIsOpen": {
+            "id": "DateLayer",
+            "large": true,
+            "medium": true,
+            "small": false
+        },
+        ...
+    }
+```
+
+[back to tableIsOpen](#uitableisOpen)
 
 >## **services : proxyUrl**
 
