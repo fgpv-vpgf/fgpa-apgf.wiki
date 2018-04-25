@@ -673,7 +673,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-[back to fullscreen](#uifullscreen)
+[:arrow_up: back to fullscreen](#uifullscreen)
 
 >## **ui : logoUrl**
 
@@ -689,7 +689,7 @@ ISO 639-1 code | Language | Default
 
 ![logoUrl](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-logo.png)
 
-[back to logoUrl](#uilogourl)
+[:arrow_up: back to logoUrl](#uilogourl)
 
 >## **ui : title**
 
@@ -703,7 +703,7 @@ ISO 639-1 code | Language | Default
 
 ![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-title.png)
 
-[back to title](#uititle)
+[:arrow_up: back to title](#uititle)
 
 >## **ui : restrictNavigation**
 
@@ -715,7 +715,7 @@ ISO 639-1 code | Language | Default
     }
 ```
 
-[back to restrictNavigation](#uirestrictnavigation)
+[:arrow_up: back to restrictNavigation](#uirestrictnavigation)
 
 >## **ui : failureFeedback**
 
@@ -732,7 +732,7 @@ ISO 639-1 code | Language | Default
 
 ![failureFeedback](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-failurefeedback.gif)
 
-[back to failureFeedback](#uifailurefeedback)
+[:arrow_up: back to failureFeedback](#uifailurefeedback)
 
 >## **ui : appBar**
 
@@ -756,7 +756,7 @@ Also, **basemap** button will appear only after **layers** button has been pushe
 
 ![appBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-appBar.png)
 
-[back to appBar](#uiappbar)
+[:arrow_up: back to appBar](#uiappbar)
 
 >## **ui : navBar**
 
@@ -774,7 +774,7 @@ The application bar could be found at the bottom right corner of the viewer.
 
 ![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-navBar.png)
 
-[back to navBar](#uinavbar)
+[:arrow_up: back to navBar](#uinavbar)
 
 >## **ui : sideMenu**
 
@@ -795,7 +795,7 @@ This code snippet will generate a sidemenu containing four categories with a tit
 
 ![sideMenu](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-sidemenu-config.png)
 
-[back to sideMenu](#uisidemenu)
+[:arrow_up: back to sideMenu](#uisidemenu)
 
 >## **ui : about**
 
@@ -833,7 +833,7 @@ about\
 
 ![about folderName](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-about-foldername.gif)
 
-[back to about](#uiabout)
+[:arrow_up: back to about](#uiabout)
 
 >## **ui : help**
 
@@ -862,7 +862,7 @@ help\
         fr-CA.md
 ```
 
-[back to help](#uihelp)
+[:arrow_up: back to help](#uihelp)
 
 >## **ui : legend**
 
@@ -879,7 +879,7 @@ help\
     }
 ```
 
-[back to legend](#uilegend)
+[:arrow_up: back to legend](#uilegend)
 
 >## **ui : tableIsOpen**
 
@@ -896,7 +896,7 @@ help\
     }
 ```
 
-[back to tableIsOpen](#uitableisopen)
+[:arrow_up: back to tableIsOpen](#uitableisopen)
 
 >## **services : proxyUrl**
 
@@ -910,7 +910,7 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-[back to proxyUrl](#servicesproxyurl)
+[:arrow_up: back to proxyUrl](#servicesproxyurl)
 
 >## **services : exportMapUrl**
 
@@ -928,7 +928,7 @@ This service is used when you push the **DOWNLOAD** button of the [export](#serv
 
 ![download](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-download.png)
 
-[back to exportMapUrl](#servicesexportmapurl)
+[:arrow_up: back to exportMapUrl](#servicesexportmapurl)
 
 >## **services : geometryUrl**
 
@@ -942,7 +942,7 @@ You can find more information about the **geometry services** [here](https://dev
     }
 ```
 
-[back to geometryUrl](#servicesgeometryurl)
+[:arrow_up: back to geometryUrl](#servicesgeometryurl)
 
 >## **services : googleAPIKey**
 
@@ -956,7 +956,7 @@ You can find more information about the **google API Key service** [here](https:
     }
 ```
 
-[back to googleAPIKey](#servicesgoogleapikey)
+[:arrow_up: back to googleAPIKey](#servicesgoogleapikey)
 
 
 >## **services : search**
@@ -976,7 +976,7 @@ Searches can be done through the search bar.
 
 ![search](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-search.png)
 
-[back to search](#servicessearch)
+[:arrow_up: back to search](#servicessearch)
 
 >## services : search : disabledSearches
 
@@ -989,7 +989,7 @@ Searches can be done through the search bar.
         }
 ```
 
-[back to search](#servicessearchdisabledSearches)
+[:arrow_up: back to search](#servicessearchdisabledSearches)
 
 >## services : search : serviceUrls
 
@@ -1012,7 +1012,7 @@ Default search services are provided by Natural Resources Canada and cover Canad
     }
 ```
 
-[back to serviceUrls](#servicessearchserviceurls)
+[:arrow_up: back to serviceUrls](#servicessearchserviceurls)
 
 >## **services : export**
 
@@ -1039,7 +1039,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![Settings](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-settings.png)
 
-[back to export](#servicesexport)
+[:arrow_up: back to export](#servicesexport)
 
 >## services : export : title
 
@@ -1057,7 +1057,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![title](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-title.png)
 
-[back to title](#servicesexporttitle)
+[:arrow_up: back to title](#servicesexporttitle)
 
 >## services : export : map
 
@@ -1074,7 +1074,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![map](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-map.png)
 
-[back to map](#servicesexportmap)
+[:arrow_up: back to map](#servicesexportmap)
 
 >## services : export : mapElements
 
@@ -1091,7 +1091,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![mapElements](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-mapElements.png)
 
-[back to mapElements](#servicesexportmapelements)
+[:arrow_up: back to mapElements](#servicesexportmapelements)
 
 >## services : export : legend
 
@@ -1108,7 +1108,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![legend](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-legend.png)
 
-[back to legend](#servicesexportlegend)
+[:arrow_up: back to legend](#servicesexportlegend)
 
 >## services : export : footnote
 
@@ -1126,7 +1126,7 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![footnote](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-footnote.png)
 
-[back to footnote](#servicesexportfootnote)
+[:arrow_up: back to footnote](#servicesexportfootnote)
 
 >## services : export : timestamp
 
@@ -1143,4 +1143,4 @@ Accessing the export settings can be done through the settings button ![Settings
 
 ![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-timestamp.png)
 
-[back to timestamp](#servicesexporttimestamp)
+[:arrow_up: back to timestamp](#servicesexporttimestamp)
