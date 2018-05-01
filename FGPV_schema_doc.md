@@ -1412,7 +1412,8 @@ You can find more information about **proxy services** [here](https://developers
 
 >## **services : exportMapUrl**
 
-You can find more information about **exporting map to image services** [here](https://developers.arcgis.com/rest/services-reference/export-web-map-task.htm).
+You can find more information about **exporting map to image services** 
+<a  target="_blank" href="https://developers.arcgis.com/rest/services-reference/export-web-map-task.htm">here</a>.
 
 ```js
     "services"{
