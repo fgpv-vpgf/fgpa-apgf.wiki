@@ -238,27 +238,6 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
-## **Version**
-
-The schema version used to validate the configuration file.  The schema should enumerate the list of versions accepted by this version of the viewer.
-
-```js
-"version": "2.2"
-```
-
-## **Language**
-
-ISO 639-1 code indicating the language of strings in the schema file.
-
-ISO 639-1 code | Language | Default
-----|----|----
-"en"| English | Yes
-"fr"| French |
-
-```js
-"language": "en"
-```
-
 ## **Annex**
 
 
