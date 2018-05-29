@@ -947,7 +947,7 @@ Each item contains these three properties
 
 ***
 >### [node:_**`wmsLayerEntryNode`**_](#node--wmslayerentrynode)
->>Layers coming from an esri feature service.
+>>One layer entry in a WMS service.
 
 | Type | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- |
@@ -1065,7 +1065,7 @@ Each item contains these three properties
 ***
 
 >### [node:_**`dynamicLayerEntryNode`**_](#node--dynamiclayerentrynode)
->>Layers coming from an esri feature service.
+>>Layer entry coming from an esri dynamic service.
 
 | Type | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- |
