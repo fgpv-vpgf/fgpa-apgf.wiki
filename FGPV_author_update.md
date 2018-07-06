@@ -36,8 +36,19 @@ Remove existing **av-version-dev** tags in forms
 > { 'key': 'layers[].refreshInterval', 'htmlClass': 'av-form-advance hidden ~~av-version-dev~~' },
 
 
-### 4. Simplify forms and remove 
+### 4. Simplify forms 
 
+```
+  { 'key': 'baseMaps[].attribution.logo' }
+      // { 'key': 'baseMaps[].attribution.logo' }
+     // To be brought back with version 2.5 since we want the new element altext (v2.4) to be hide with prod version (2.3)
+           { 'key': 'baseMaps[].attribution.logo', 'items': [
+           { 'key': 'baseMaps[].attribution.logo.enabled' },
+           { 'key': 'baseMaps[].attribution.logo.value' },
+           { 'key': 'baseMaps[].attribution.logo.altText', 'htmlClass': 'av-form-advance hidden  av-version-dev  av-version-dev-hide' },
+           { 'key': 'baseMaps[].attribution.logo.link' }
+           ]}
+```
 ### 5. Add/remove objects in schemas depending on schema modifications
 
 ### 6. Update forms and add classes for added objects
