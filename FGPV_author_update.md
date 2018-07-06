@@ -1,4 +1,5 @@
 Work in progress...
+Show examples
 
 ### 1. Update constants
 In [/src/app/core/constant.service.js](https://github.com/fgpv-vpgf/fgpa-apgf/blob/develop/src/app/core/constant.service.js#L51) change constants value:
