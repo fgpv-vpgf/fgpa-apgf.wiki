@@ -3,18 +3,17 @@
 This is a non-exhaustive guide to help you when it's time to upgrade the Author version.
 It is recommanded to follow the steps in the proposed order.
 
-- [Guide to upgrade Author version](#guide-to-upgrade-author-version)
-        - [**1. Update constants**](#1-update-constants)
-        - [**2. Update version.{language}.json**](#2-update-versionlanguagejson)
-        - [**3. Remove development version tags in schemas**](#3-remove-development-version-tags-in-schemas)
-        - [**4. Simplify forms if needed**](#4-simplify-forms-if-needed)
-        - [**5. Add/remove objects in schemas depending on schema modifications**](#5-addremove-objects-in-schemas-depending-on-schema-modifications)
-        - [**6. Update forms and add classes for added objects**](#6-update-forms-and-add-classes-for-added-objects)
-        - [**7. Add wathever is needed to process new parameters**](#7-add-wathever-is-needed-to-process-new-parameters)
-        - [**8. Update schema(s) on wiki**](#8-update-schemas-on-wiki)
-        - [**9. Example**](#9-example)
-        - [**9.1 Introduce the new element in the development version**](#91-introduce-the-new-element-in-the-development-version)
-        - [**9.2 Set the element has a standard element of the production version**](#92-set-the-element-has-a-standard-element-of-the-production-version)
+- [**1. Update constants**](#1-update-constants)
+- [**2. Update version.{language}.json**](#2-update-versionlanguagejson)
+- [**3. Remove development version tags in schemas**](#3-remove-development-version-tags-in-schemas)
+- [**4. Simplify forms if needed**](#4-simplify-forms-if-needed)
+- [**5. Add/remove objects in schemas depending on schema modifications**](#5-addremove-objects-in-schemas-depending-on-schema-modifications)
+- [**6. Update forms and add classes for added objects**](#6-update-forms-and-add-classes-for-added-objects)
+- [**7. Add wathever is needed to process new parameters**](#7-add-wathever-is-needed-to-process-new-parameters)
+- [**8. Update schema(s) on wiki**](#8-update-schemas-on-wiki)
+- [**9. Example**](#9-example)
+- [**9.1 Introduce the new element in the development version**](#91-introduce-the-new-element-in-the-development-version)
+- [**9.2 Set the element has a standard element of the production version**](#92-set-the-element-has-a-standard-element-of-the-production-version)
 
 ### **1. Update constants**
 In [/src/app/core/constant.service.js](https://github.com/fgpv-vpgf/fgpa-apgf/blob/develop/src/app/core/constant.service.js#L51) change constants value:
