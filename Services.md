@@ -271,7 +271,7 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [**timestamp : isSelectable**](#services--export--timeout)| *integer* |  | `120` | `true` | Services/Export Map | - | - |
+| [**timeout**](#services--export--timeout)| *integer* |  | `120` | `true` | Services/Export Map | - | - |
 
 [:arrow_up: back to Services](#services-json-tree)
 
@@ -280,7 +280,7 @@ A set of service endpoints used by the viewer.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| [**timestamp : isSelectable**](#services--export--cleancanvas)| *boolean* |  | `false` | `true` | Services/Export Map | - | - |
+| [**cleanCanvas**](#services--export--cleancanvas)| *boolean* |  | `false` | `true` | Services/Export Map | - | - |
 
 [:arrow_up: back to Services](#services-json-tree)
 
