@@ -6,7 +6,7 @@ A set of service endpoints used by the viewer.
 
 &emsp; [**"services"**](#services): **{**<br/>
 &emsp;&emsp;&emsp; ["proxyUrl"](#servicesproxyurl): ...,<br/>
-&emsp;&emsp;&emsp; ["corsEverywhere"](#servicescors): ...,<br/>
+&emsp;&emsp;&emsp; ["corsEverywhere"](#corsEverywhere): ...,<br/>
 &emsp;&emsp;&emsp; ["exportMapUrl"](#servicesexportmapurl): ...,<br/>
 &emsp;&emsp;&emsp; ["geometryUrl"](#servicesgeometryurl): ...,<br/>
 &emsp;&emsp;&emsp; ["googleAPIKey"](#servicesgoogleapikey): ...,<br/>
@@ -72,6 +72,8 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"http://.../ProxyEndPoint"` | Services/Service End Points | Yes | - |
 
+[:arrow_up: back to Services](#services-json-tree)
+
 >### [services:_**`corsEverywhere`**_](#services--corsEverywhere)
 >>A boolean indicating that all services are CORS enabled. This is mutually exclusive with proxyUrl..
 
@@ -113,7 +115,7 @@ A set of service endpoints used by the viewer.
 
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| *string* | `""` | `""http://..."` | Services/Service End Points | Yes | - |
+| *string* | `""` | `"http://..."` | Services/Service End Points | Yes | - |
 
 [:arrow_up: back to Services](#services-json-tree)
 ***
@@ -231,6 +233,9 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | [**legend : isSelectable**](#services--export--legend) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | [**legend : isSelected**](#services--export--legend) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+| [**legend : showInfoSymbology**](#services--export--legend) | *boolean* |  | `false` | `true` | Services/Export Map | - | - |
+| [**legend : showControlledSymbology**](#services--export--legend) | *boolean* |  | `false` | `true` | Services/Export Map | - | - |
+| [**legend : columnWidth**](#services--export--legend) | *integer* |  | `350` | `true` | Services/Export Map | - | - |
 
 >### [services:export:_**`footnote`**_](#services--export--footnote)
 >>Foot notice to add to exported map.
