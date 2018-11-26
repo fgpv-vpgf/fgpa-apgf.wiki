@@ -51,6 +51,8 @@ A set of service endpoints used by the viewer.
 &emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexporttimestamp): ...,<br/>
 &emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexporttimestamp): ...<br/>
 &emsp;&emsp;&emsp;&emsp;     }<br/>
+&emsp;&emsp;&emsp;&emsp;     [**"timeout"**](#servicesexporttimeout): ...<br/>
+&emsp;&emsp;&emsp;&emsp;     [**"cleanCanvas"**](#servicesexportcleancanvas): ...<br/>
 &emsp;&emsp;&emsp; }<br/>
 &emsp; *}*
 
@@ -261,6 +263,24 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | [**timestamp : isSelectable**](#services--export--timestamp)| *boolean* |  | `true` | `true` | Services/Export Map | - | - |
 | [**timestamp : isSelected**](#services--export--timestamp) | *boolean* |  | `true` | `true` | Services/Export Map | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
+
+### [services:export:_**`timeout`**_](#services--export--timeout)
+>>A timeout delay in milliseconds after which the export image generation is considered to have failed. Defaults to 120sec.
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [**timestamp : isSelectable**](#services--export--timeout)| *integer* |  | `120` | `true` | Services/Export Map | - | - |
+
+[:arrow_up: back to Services](#services-json-tree)
+
+### [services:export:_**`timeout`**_](#services--export--cleancanvas)
+>>If set to true the export will omit layers and images that would cause issues with saving. If set to false users may need to save by right-clicking and selecting save image.
+
+| Name | Type | Description | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| [**timestamp : isSelectable**](#services--export--cleancanvas)| *boolean* |  | `false` | `true` | Services/Export Map | - | - |
 
 [:arrow_up: back to Services](#services-json-tree)
 
@@ -544,3 +564,27 @@ Accessing the export settings can be done through the settings button ![Settings
 ![timestamp](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/services-export-timestamp.png)
 
 [:arrow_up: back to timestamp](#servicesexporttimestamp)
+
+>## services : export : timeout
+
+```js
+    "export": {
+      ...,
+      "timeout": 120,
+      ...
+    }
+```
+
+[:arrow_up: back to timestamp](#servicesexporttimeout)
+
+>## services : export : cleancanvas
+
+```js
+    "export": {
+      ...,
+      "cleanCanvas": false,
+      ...
+    }
+```
+
+[:arrow_up: back to timestamp](#servicesexportcleancanvas)
