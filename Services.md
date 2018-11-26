@@ -280,7 +280,7 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-[:arrow_up: back to proxyUrl](#servicesproxycors)
+[:arrow_up: back to proxyUrl](#servicesproxyurl)
 
 >## **services : corsEverywhere**
 
@@ -292,7 +292,7 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-[:arrow_up: back to proxyUrl](#servicescors)
+[:arrow_up: back to proxyUrl](#corsEverywhere)
 
 >## **services : exportMapUrl**
 
