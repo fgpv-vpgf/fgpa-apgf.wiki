@@ -275,7 +275,7 @@ A set of service endpoints used by the viewer.
 
 [:arrow_up: back to Services](#services-json-tree)
 
-### [services:export:_**`timeout`**_](#services--export--cleancanvas)
+### [services:export:_**`cleanCanvas`**_](#services--export--cleancanvas)
 >>If set to true the export will omit layers and images that would cause issues with saving. If set to false users may need to save by right-clicking and selecting save image.
 
 | Name | Type | Description | Default value | Example | Author section | Advance | Required |
@@ -575,9 +575,9 @@ Accessing the export settings can be done through the settings button ![Settings
     }
 ```
 
-[:arrow_up: back to timestamp](#servicesexporttimeout)
+[:arrow_up: back to timeout](#servicesexporttimeout)
 
->## services : export : cleancanvas
+>## services : export : cleanCanvas
 
 ```js
     "export": {
@@ -587,4 +587,4 @@ Accessing the export settings can be done through the settings button ![Settings
     }
 ```
 
-[:arrow_up: back to timestamp](#servicesexportcleancanvas)
+[:arrow_up: back to cleanCanvas](#servicesexportcleancanvas)
