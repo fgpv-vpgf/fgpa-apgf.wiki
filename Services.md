@@ -6,9 +6,11 @@ A set of service endpoints used by the viewer.
 
 &emsp; [**"services"**](#services): **{**<br/>
 &emsp;&emsp;&emsp; ["proxyUrl"](#servicesproxyurl): ...,<br/>
+&emsp;&emsp;&emsp; ["corsEverywhere"](#servicescors): ...,<br/>
 &emsp;&emsp;&emsp; ["exportMapUrl"](#servicesexportmapurl): ...,<br/>
 &emsp;&emsp;&emsp; ["geometryUrl"](#servicesgeometryurl): ...,<br/>
 &emsp;&emsp;&emsp; ["googleAPIKey"](#servicesgoogleapikey): ...,<br/>
+&emsp;&emsp;&emsp; ["esriLibUrl"](#servicesesriliburl): ...,<br/>
 &emsp;&emsp;&emsp; [**"search"**](#servicessearch): {<br/>
 &emsp;&emsp;&emsp;&emsp; ["disabledSearches"](#servicessearchdisabledsearches): [...],<br/>
 &emsp;&emsp;&emsp;&emsp; [**"serviceUrls"**](#servicessearchserviceurls): {<br/>
@@ -36,6 +38,9 @@ A set of service endpoints used by the viewer.
 &emsp;&emsp;&emsp;&emsp;     [**"legend"**](#servicesexportlegend): {<br/>
 &emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexportlegend): ...,<br/>
 &emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelectable"](#servicesexportlegend): ...<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["showInfoSymbology"](#servicesexportlegend): ...<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["showControlledSymbology"](#servicesexportlegend): ...<br/>
+&emsp;&emsp;&emsp;&emsp;&emsp;         ["columnWidth"](#servicesexportlegend): ...<br/>
 &emsp;&emsp;&emsp;&emsp;     },<br/>
 &emsp;&emsp;&emsp;&emsp;     [**"footnote"**](#servicesexportfootnote): {<br/>
 &emsp;&emsp;&emsp;&emsp;&emsp;         ["isSelected"](#servicesexportfootnote): ...,<br/>
@@ -67,6 +72,14 @@ A set of service endpoints used by the viewer.
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"http://.../ProxyEndPoint"` | Services/Service End Points | Yes | - |
 
+>### [services:_**`corsEverywhere`**_](#services--corsEverywhere)
+>>A boolean indicating that all services are CORS enabled. This is mutually exclusive with proxyUrl..
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *boolean* | `false` | `` | Services/Service End Points | Yes | - |
+
+
 [:arrow_up: back to Services](#services-json-tree)
 ***
 >### [services:_**`exportMapUrl`**_](#services--exportmapurl)
@@ -93,6 +106,14 @@ A set of service endpoints used by the viewer.
 | Type | Default value | Example | Author section | Advance | Required |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | *string* | `""` | `"AIzaSyBT6w4TvRdWFhFk35tc"` | Services/Service End Points | Yes | - |
+
+[:arrow_up: back to Services](#services-json-tree)
+>### [services:_**`esriLibUrl`**_](#services--esriLibUrl)
+>>ESRI JavaSCript API endpoint. Note, we can't use a version greater than v3.22.
+
+| Type | Default value | Example | Author section | Advance | Required |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| *string* | `""` | `""http://..."` | Services/Service End Points | Yes | - |
 
 [:arrow_up: back to Services](#services-json-tree)
 ***
@@ -254,7 +275,19 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-[:arrow_up: back to proxyUrl](#servicesproxyurl)
+[:arrow_up: back to proxyUrl](#servicesproxycors)
+
+>## **services : corsEverywhere**
+
+```js
+    "services"{
+        ...,
+        "corsEverywhere": false,
+        ...
+    }
+```
+
+[:arrow_up: back to proxyUrl](#servicescors)
 
 >## **services : exportMapUrl**
 
@@ -301,6 +334,21 @@ You can find more information about the **google API Key service** [here](https:
 ```
 
 [:arrow_up: back to googleAPIKey](#servicesgoogleapikey)
+
+
+>## **services : ESRI Library URL**
+
+SRI JavaSCript API endpoint. Note, we can't use a version greater than v3.22.
+
+```js
+    "services"{
+        ...,
+        "esriLibUrl": "http://...",
+        ...
+    }
+```
+
+[:arrow_up: back to esriLibUrl](#servicesesriliburl)
 
 
 >## **services : search**
@@ -444,7 +492,10 @@ Accessing the export settings can be done through the settings button ![Settings
       ...,
       "legend": {
         "isSelectable": true,
-        "isSelected": true
+        "isSelected": true,
+        "showInfoSymbology": false,
+        "showControlledSymbology": false,
+        "columnWidth": 350
       },
       ...
     }
