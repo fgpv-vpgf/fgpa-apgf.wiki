@@ -6,7 +6,7 @@ A set of service endpoints used by the viewer.
 
 &emsp; [**"services"**](#services): **{**<br/>
 &emsp;&emsp;&emsp; ["proxyUrl"](#servicesproxyurl): ...,<br/>
-&emsp;&emsp;&emsp; ["corsEverywhere"](#corsEverywhere): ...,<br/>
+&emsp;&emsp;&emsp; ["corsEverywhere"](#servicescorsEverywhere): ...,<br/>
 &emsp;&emsp;&emsp; ["exportMapUrl"](#servicesexportmapurl): ...,<br/>
 &emsp;&emsp;&emsp; ["geometryUrl"](#servicesgeometryurl): ...,<br/>
 &emsp;&emsp;&emsp; ["googleAPIKey"](#servicesgoogleapikey): ...,<br/>
@@ -292,7 +292,7 @@ You can find more information about **proxy services** [here](https://developers
     }
 ```
 
-[:arrow_up: back to proxyUrl](#corsEverywhere)
+[:arrow_up: back to corsEverywhere](#servicescorsEverywhere)
 
 >## **services : exportMapUrl**
 
